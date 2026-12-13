@@ -3,1360 +3,1084 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>奥卡橱柜衣柜全屋定制设计 AOKA · 把每一寸，都定制得刚刚好</title>
-<meta name="description" content="奥卡橱柜衣柜全屋定制设计。橱柜 · 衣柜 · 全屋定制，主案设计师全程负责，从量尺到安装一套方案落地。预约免费量尺。">
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pannellum@2.5.7/build/pannellum.css">
+<title>YOULIGE · Premium Bespoke Furniture</title>
+<meta name="description" content="YOULIGE - Global B2B custom furniture manufacturer. Discover premium chairs and bespoke solutions for hotels, commercial spaces, and luxury villas.">
+<!-- Open Graph -->
+<meta property="og:title" content="YOULIGE · Premium Bespoke Furniture">
+<meta property="og:description" content="Bespoke Manufacturing · Global Export. Explore our curated collection of premium chairs.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23C9A86A' stroke-width='1.8'%3E%3Cpath d='M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z'/%3E%3Cpolyline points='9 22 9 12 15 12 15 22'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
 <style>
+/* ============================================================
+   TOKENS & RESET
+   ============================================================ */
 :root{
-  --bg:#FAF6EF; --surface:#FFFDF9; --surface-2:#F1E8DC;
-  --text:#2E2A26; --text-muted:#75695E;
-  --brand:#8B6B4F; --brand-dark:#2E2A26; --accent:#C97B5A;
-  --ink:#2E2A26; --border:#E4D9CB; --success:#7F8F6E;
-  --radius-card:10px; --radius-btn:999px;
-  --shadow-soft:0 2px 12px rgba(46,42,38,.04);
-  --shadow-hover:0 12px 32px rgba(46,42,38,.10);
-  --max:1200px;
-  --font-serif:"Noto Serif SC","Songti SC","STSong","SimSun",serif;
-  --font-sans:"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,sans-serif;
+  --bg-body: #FAFAFA;
+  --bg-white: #FFFFFF;
+  --ink-dark: #1A1A1A;
+  --text-main: #333333;
+  --text-light: #888888;
+  --border-light: #EAEAEA;
+  --font-sans: 'Inter', -apple-system, 'PingFang SC', 'Microsoft YaHei', sans-serif;
+  --font-serif: 'Playfair Display', 'Songti SC', serif;
+  --max-width: 1440px;
+
+  /* 询盘区暗黑专色 */
+  --dark-bg: #0A0A0A;
+  --dark-surface: #141414;
+  --dark-border: #2A2A2A;
+  --gold-accent: #C9A86A;
+  --gold-hover: #B89758;
 }
-*,*::before,*::after{box-sizing:border-box;}
-html{scroll-behavior:smooth;}
-body{margin:0; background:var(--bg); color:var(--text); font-family:var(--font-sans); font-size:16px; line-height:1.75; -webkit-font-smoothing:antialiased;}
-img{max-width:100%; display:block;}
-a{color:inherit; text-decoration:none;}
-button{font-family:inherit;}
-.wrap{max-width:var(--max); margin:0 auto; padding:0 24px;}
-section{scroll-margin-top:88px;}
-h1,h2,h3{font-family:var(--font-serif); font-weight:500; margin:0; letter-spacing:.01em; color:var(--ink);}
-
-.btn{display:inline-flex; align-items:center; justify-content:center; gap:8px; padding:13px 26px; border-radius:var(--radius-btn); font-size:15px; font-weight:500; border:1px solid transparent; cursor:pointer; transition:.25s ease; white-space:nowrap;}
-.btn--primary{background:var(--brand); color:#fff;}
-.btn--primary:hover{background:var(--brand-dark); transform:translateY(-1px); box-shadow:0 10px 24px rgba(46,42,38,.22);}
-.btn--ghost{background:transparent; color:var(--brand); border-color:var(--border);}
-.btn--ghost:hover{background:var(--surface-2); border-color:var(--brand);}
-.btn--light{background:#fff; color:var(--brand);}
-.btn--light:hover{background:#FFF6EA;}
-.btn--sm{padding:9px 18px; font-size:14px;}
-
-.eyebrow{font-size:12.5px; letter-spacing:.18em; color:var(--accent); text-transform:uppercase; margin-bottom:12px; font-weight:500;}
-.sec-head{max-width:640px; margin-bottom:44px;}
-.sec-head h2{font-size:clamp(26px,3.4vw,40px); line-height:1.2;}
-.sec-head p{color:var(--text-muted); margin:14px 0 0; font-size:15px;}
-.sec-head--center{margin-left:auto; margin-right:auto; text-align:center;}
-
-.ph{position:relative; overflow:hidden; background:radial-gradient(120% 90% at 72% 8%, #FFF7EC 0%, transparent 62%), linear-gradient(160deg,#F0E4D5 0%,#E5D5C1 55%,#D9C5AD 100%);}
-.ph::after{content:""; position:absolute; inset:0; opacity:.55; pointer-events:none; background-image:linear-gradient(115deg, rgba(255,255,255,.5) 0 2px, transparent 2px 100%), linear-gradient(65deg, rgba(46,42,38,.07) 0 1px, transparent 1px 100%); background-size:120px 120px, 88px 88px;}
-.ph__label{position:absolute; left:14px; top:14px; z-index:2; font-size:12px; color:var(--text-muted); background:rgba(255,253,249,.82); padding:3px 10px; border-radius:999px;}
-
-.nav{position:sticky; top:0; z-index:60; background:rgba(250,246,239,.94); backdrop-filter:blur(10px); transition:box-shadow .3s, border-color .3s; border-bottom:1px solid transparent;}
-.nav.is-scrolled{border-bottom-color:var(--border); box-shadow:0 4px 20px rgba(46,42,38,.05);}
-.nav__inner{max-width:var(--max); margin:0 auto; padding:0 24px; height:76px; display:flex; align-items:center; gap:36px;}
-.logo{display:flex; align-items:center; gap:12px;}
-.logo__mark{width:34px; height:34px; flex:0 0 34px;}
-.logo__text{display:flex; flex-direction:column; line-height:1.1;}
-.logo__en{font-family:var(--font-serif); font-size:15px; letter-spacing:.22em; color:var(--ink); font-weight:500;}
-.logo__cn{font-size:11px; letter-spacing:.12em; color:var(--text-muted); margin-top:3px;}
-.nav__links{display:flex; gap:28px; margin-left:auto; font-size:14.5px; color:var(--text-muted);}
-.nav__links a{transition:color .2s;}
-.nav__links a:hover{color:var(--brand);}
-.nav__actions{display:flex; align-items:center; gap:16px;}
-.nav__tel{font-size:14.5px; color:var(--brand); font-weight:500;}
-.burger{display:none; margin-left:auto; width:42px; height:42px; border:1px solid var(--border); background:var(--surface); border-radius:10px; cursor:pointer; align-items:center; justify-content:center;}
-.burger span{display:block; width:18px; height:1.5px; background:var(--text); position:relative;}
-.burger span::before,.burger span::after{content:""; position:absolute; left:0; width:18px; height:1.5px; background:var(--text);}
-.burger span::before{top:-6px;} .burger span::after{top:6px;}
-
-.view{display:none;}
-.view.is-active{display:block;}
-
-.hero{padding:64px 0 96px;}
-.hero__grid{display:grid; grid-template-columns:5fr 7fr; gap:64px; align-items:center;}
-.hero__copy h1{font-size:clamp(40px,5.2vw,64px); line-height:1.08; font-weight:500; letter-spacing:-.01em; color:var(--ink);}
-.hero__sub{color:var(--text-muted); font-size:16px; margin:24px 0 32px; max-width:460px;}
-.hero__cta{display:flex; gap:14px; flex-wrap:wrap;}
-.hero__trust{margin-top:30px; font-size:13.5px; color:var(--text-muted); letter-spacing:.02em;}
-.hero__trust b{color:var(--brand); font-weight:600;}
-.hero__visual{position:relative; margin:0;}
-.hero__visual .ph{aspect-ratio:4/5; border-radius:8px; overflow:hidden;}
-.hero__visual figcaption{font-size:12.5px; color:var(--text-muted); margin-top:14px; letter-spacing:.02em;}
-
-.trust-strip{background:var(--surface-2); border-top:1px solid var(--border); border-bottom:1px solid var(--border);}
-.trust-strip .wrap{display:flex; flex-wrap:wrap; justify-content:space-between; gap:16px 32px; padding-top:22px; padding-bottom:22px;}
-.trust-strip span{font-size:14px; color:var(--text-muted); letter-spacing:.02em; position:relative; padding-left:16px;}
-.trust-strip span::before{content:""; position:absolute; left:0; top:50%; width:5px; height:5px; border-radius:50%; background:var(--accent); transform:translateY(-50%);}
-
-.works{padding:104px 0;}
-.works__head{display:flex; align-items:flex-end; justify-content:space-between; gap:24px; flex-wrap:wrap; margin-bottom:44px;}
-.works__head h2{font-size:clamp(28px,3.4vw,40px);}
-.works__head .eyebrow{margin-bottom:10px;}
-.tabs{display:flex; gap:8px; flex-wrap:wrap;}
-.tab{padding:9px 18px; border-radius:var(--radius-btn); border:1px solid var(--border); background:transparent; color:var(--text-muted); font-size:13.5px; cursor:pointer; transition:.2s;}
-.tab:hover{border-color:var(--brand); color:var(--brand);}
-.tab.is-active{background:var(--brand); border-color:var(--brand); color:#fff;}
-
-.works__grid{display:grid; grid-template-columns:repeat(6,1fr); gap:24px;}
-.case-card{background:var(--surface); border:1px solid var(--border); border-radius:var(--radius-card); overflow:hidden; transition:border-color .25s ease, box-shadow .25s ease; display:flex; flex-direction:column; cursor:pointer; grid-column:span 2;}
-.case-card:hover{border-color:var(--brand); box-shadow:var(--shadow-soft);}
-.case-card:nth-child(1),.case-card:nth-child(2){grid-column:span 3;}
-.case-card:nth-child(1) .case-card__media,.case-card:nth-child(2) .case-card__media{aspect-ratio:4/5;}
-.case-card__media{position:relative; aspect-ratio:4/3; overflow:hidden;}
-.case-card__media .ph{position:absolute; inset:0; transition:transform .5s ease;}
-.case-card:hover .case-card__media .ph{transform:scale(1.03);}
-.case-card__tag{position:absolute; left:12px; bottom:12px; z-index:3; background:rgba(255,253,249,.9); backdrop-filter:blur(4px); font-size:12px; color:var(--text); padding:5px 11px; border-radius:999px; letter-spacing:.02em;}
-.case-card__body{padding:18px 20px 20px; display:flex; flex-direction:column; flex:1;}
-.case-card__title{font-family:var(--font-serif); font-size:17px; line-height:1.45; margin:0 0 6px; font-weight:500;}
-.case-card__meta{font-size:12.5px; color:var(--text-muted); margin:0 0 14px;}
-.case-card__designer{font-size:12px; color:var(--text-muted); display:flex; align-items:center; gap:6px; margin-bottom:12px;}
-.case-card__designer i{width:20px; height:20px; border-radius:50%; background:var(--surface-2); display:grid; place-items:center; font-style:normal; font-size:10px; color:var(--brand);}
-.case-card__cta{font-size:13.5px; color:var(--brand); font-weight:500; margin-top:auto; letter-spacing:.01em;}
-.case-card:hover .case-card__cta{color:var(--accent);}
-
-.designers{padding:104px 0; background:var(--surface);}
-.designer-list{border-top:1px solid var(--border);}
-.designer-row{display:grid; grid-template-columns:72px 1fr auto; gap:28px; align-items:center; padding:28px 0; border-bottom:1px solid var(--border);}
-.designer-row__avatar{width:72px; height:72px; border-radius:50%; background:linear-gradient(160deg,#F0E4D5,#D9C5AD); display:grid; place-items:center; font-family:var(--font-serif); font-size:26px; color:var(--brand);}
-.designer-row__main h3{font-size:20px; font-weight:500; margin:0 0 6px; color:var(--ink);}
-.designer-row__main h3 span{font-family:var(--font-sans); font-size:13px; color:var(--accent); font-weight:400; margin-left:12px;}
-.designer-row__main p{font-size:14px; color:var(--text-muted); margin:0; max-width:620px;}
-.designer-row__link{font-size:14px; color:var(--brand); font-weight:500; white-space:nowrap;}
-.designer-row__link:hover{color:var(--accent);}
-
-.services{padding:104px 0;}
-.services__grid{display:grid; grid-template-columns:repeat(3,1fr); gap:24px;}
-.service-card{background:var(--surface); border:1px solid var(--border); border-radius:var(--radius-card); overflow:hidden; transition:border-color .25s ease, box-shadow .25s ease; cursor:pointer;}
-.service-card:hover{border-color:var(--brand); box-shadow:var(--shadow-soft);}
-.service-card__media{aspect-ratio:16/10; position:relative;}
-.service-card__media .ph{position:absolute; inset:0;}
-.service-card__body{padding:22px;}
-.service-card__body h3{font-size:20px; margin-bottom:8px;}
-.service-card__body p{color:var(--text-muted); font-size:14px; margin:0 0 16px;}
-.service-card__link{font-size:14px; color:var(--brand); font-weight:500;}
-
-.flow{padding:104px 0; background:var(--surface-2);}
-.flow__steps{display:grid; grid-template-columns:repeat(6,1fr); gap:16px; position:relative;}
-.flow__steps::before{content:""; position:absolute; top:23px; left:6%; right:6%; height:1px; background:linear-gradient(90deg,var(--border),var(--accent),var(--border));}
-.flow__step{text-align:center; position:relative;}
-.flow__num{width:46px; height:46px; margin:0 auto 14px; border-radius:50%; background:var(--surface); border:1px solid var(--border); display:grid; place-items:center; font-family:var(--font-serif); font-size:16px; color:var(--brand); position:relative; z-index:1;}
-.flow__step.is-key .flow__num{background:var(--accent); border-color:var(--accent); color:#fff;}
-.flow__step h3{font-family:var(--font-sans); font-size:15px; font-weight:600; margin:0 0 4px; color:var(--ink);}
-.flow__step p{font-size:12.5px; color:var(--text-muted); margin:0;}
-
-.quotes-strip{padding:64px 0; border-bottom:1px solid var(--border);}
-.quotes-strip__grid{display:grid; grid-template-columns:repeat(3,1fr); gap:40px;}
-.quotes-strip blockquote{margin:0; font-family:var(--font-serif); font-size:15.5px; line-height:1.7; color:var(--ink);}
-.quotes-strip cite{display:block; font-style:normal; font-family:var(--font-sans); font-size:12.5px; color:var(--text-muted); margin-top:12px;}
-
-.insights{padding:104px 0;}
-.insights__grid{display:grid; grid-template-columns:repeat(3,1fr); gap:24px;}
-.post{background:var(--surface); border:1px solid var(--border); border-radius:var(--radius-card); overflow:hidden; transition:border-color .25s ease, box-shadow .25s ease;}
-.post:hover{border-color:var(--brand); box-shadow:var(--shadow-soft);}
-.post__media{aspect-ratio:16/9; position:relative;}
-.post__media .ph{position:absolute; inset:0;}
-.post__body{padding:20px 22px;}
-.post__body h3{font-size:17px; line-height:1.5; margin:0 0 8px; font-weight:500;}
-.post__body p{font-size:13.5px; color:var(--text-muted); margin:0 0 12px;}
-.post__more{font-size:13.5px; color:var(--brand); font-weight:500;}
-
-.cta{background:var(--ink); color:#fff; padding:96px 0;}
-.cta__grid{display:grid; grid-template-columns:1fr 420px; gap:56px; align-items:center;}
-.cta h2{font-size:clamp(26px,3.4vw,38px); line-height:1.25; color:#fff; font-weight:500;}
-.cta__sub{color:#C9BEB2; margin:16px 0 24px; font-size:15px;}
-.cta__points{display:flex; gap:22px; flex-wrap:wrap; font-size:13.5px; color:#C9BEB2;}
-.cta__points span{display:flex; align-items:center; gap:7px;}
-.cta__points i{color:var(--success); font-style:normal;}
-
-.lead-form{background:var(--surface); border-radius:14px; padding:26px; color:var(--text); box-shadow:0 20px 50px rgba(0,0,0,.22);}
-.lead-form__progress{display:flex; gap:8px; font-size:12px; color:var(--text-muted); margin-bottom:22px;}
-.lead-form__progress span{flex:1; padding-bottom:7px; border-bottom:2px solid var(--border); text-align:center; transition:.25s;}
-.lead-form__progress span.is-active{color:var(--brand); border-color:var(--brand); font-weight:500;}
-.lead-form__step{border:0; padding:0; margin:0; display:none;}
-.lead-form__step.is-active{display:block; animation:fade .3s ease;}
-@keyframes fade{from{opacity:0; transform:translateY(6px);} to{opacity:1; transform:none;}}
-.lead-form legend{font-family:var(--font-serif); font-size:19px; margin-bottom:18px; padding:0; color:var(--ink);}
-.lead-form label{display:block; font-size:13.5px; color:var(--text-muted); margin-bottom:14px;}
-.lead-form select,.lead-form input{display:block; width:100%; margin-top:6px; padding:12px 14px; border:1px solid var(--border); border-radius:8px; background:#fff; color:var(--text); font-size:15px; outline:none; transition:.2s;}
-.lead-form select:focus,.lead-form input:focus{border-color:var(--brand); box-shadow:0 0 0 3px rgba(139,107,79,.12);}
-.lead-form__actions{display:flex; gap:10px; margin-top:8px;}
-.lead-form__actions .btn--primary{flex:1;}
-.lead-form__hint{font-size:12px; color:var(--text-muted); margin:12px 0 0; text-align:center;}
-.lead-form__success{text-align:center; padding:26px 8px;}
-.lead-form__success h3{font-size:20px; margin-bottom:10px;}
-.lead-form__success p{font-size:14px; color:var(--text-muted); margin:0 0 20px;}
-
-.footer{background:var(--surface-2); padding:64px 0 28px; border-top:1px solid var(--border);}
-.footer__grid{display:grid; grid-template-columns:1.8fr 1fr 1fr 1fr; gap:40px; margin-bottom:44px;}
-.footer h4{font-family:var(--font-sans); font-size:14px; font-weight:600; margin:0 0 14px; color:var(--ink);}
-.footer p,.footer li{font-size:13.5px; color:var(--text-muted); line-height:1.9;}
-.footer ul{list-style:none; padding:0; margin:0;}
-.footer a:hover{color:var(--brand);}
-.footer__meaning{font-size:13px; color:var(--text-muted); line-height:1.85; margin-top:16px; padding-top:16px; border-top:1px solid var(--border); max-width:380px;}
-.footer__meaning strong{color:var(--brand); font-weight:600;}
-.footer__bottom{border-top:1px solid var(--border); padding-top:22px; display:flex; justify-content:space-between; gap:16px; flex-wrap:wrap; font-size:12.5px; color:var(--text-muted);}
-
-.float{position:fixed; right:22px; bottom:26px; z-index:70; display:flex; flex-direction:column; gap:10px; align-items:flex-end;}
-.float__btn{width:52px; height:52px; border-radius:50%; border:none; cursor:pointer; background:var(--brand); color:#fff; font-size:20px; display:grid; place-items:center; box-shadow:0 10px 26px rgba(46,42,38,.28); transition:.25s;}
-.float__btn:hover{background:var(--brand-dark); transform:translateY(-2px);}
-.float__panel{background:var(--surface); border:1px solid var(--border); border-radius:14px; padding:18px; box-shadow:var(--shadow-hover); width:220px; display:none; text-align:center;}
-.float__panel.is-open{display:block; animation:fade .25s ease;}
-.float__panel h4{margin:0 0 6px; font-size:15px; font-family:var(--font-serif); color:var(--ink);}
-.float__panel p{font-size:12.5px; color:var(--text-muted); margin:0 0 14px;}
-.qr{width:120px; height:120px; margin:0 auto 10px; border-radius:10px; background:repeating-linear-gradient(45deg,#E4D9CB 0 6px,#FFFDF9 6px 12px); border:1px solid var(--border);}
-.mobile-bar{display:none;}
-
-.detail{padding-bottom:0;}
-.breadcrumb{font-size:13px; color:var(--text-muted); padding:24px 0 0;}
-.breadcrumb a:hover{color:var(--brand);}
-.detail__head{padding:18px 0 32px; max-width:900px;}
-.detail__head h1{font-size:clamp(26px,3.6vw,40px); line-height:1.3; margin-bottom:16px; font-weight:500;}
-.chips{display:flex; gap:8px; flex-wrap:wrap;}
-.chip{font-size:12.5px; padding:6px 14px; border-radius:999px; background:var(--surface-2); color:var(--text-muted);}
-.chip--brand{background:rgba(139,107,79,.12); color:var(--brand); font-weight:500;}
-.chip--accent{background:rgba(201,123,90,.14); color:var(--accent); font-weight:500;}
-.detail__head-actions{display:flex; gap:12px; margin-top:24px; flex-wrap:wrap;}
-
-.tour-hero{position:relative; border-radius:10px; overflow:hidden; aspect-ratio:16/9; box-shadow:var(--shadow-soft);}
-.tour-hero .ph{position:absolute; inset:0;}
-.tour-hero__overlay{position:absolute; inset:0; z-index:3; display:flex; align-items:center; justify-content:center; background:linear-gradient(180deg,rgba(46,42,38,.08),rgba(46,42,38,.42));}
-.tour-play{width:88px; height:88px; border-radius:50%; border:1px solid rgba(255,255,255,.7); background:rgba(139,107,79,.72); backdrop-filter:blur(6px); color:#fff; display:grid; place-items:center; cursor:pointer; transition:.25s; font-size:26px;}
-.tour-play:hover{transform:scale(1.06); background:rgba(139,107,79,.9);}
-.tour-play span{font-size:12px; margin-top:2px;}
-.tour-hero__info{position:absolute; left:20px; bottom:20px; z-index:4; color:#fff; font-size:13px; display:flex; gap:16px; flex-wrap:wrap;}
-.tour-hero__actions{position:absolute; right:20px; bottom:20px; z-index:4; display:flex; gap:10px;}
-
-.detail__sec{padding:64px 0; border-bottom:1px solid var(--border);}
-.detail__sec:last-child{border-bottom:none;}
-.detail__sec h2{font-size:clamp(22px,2.6vw,30px); margin-bottom:24px; font-weight:500;}
-.gallery{display:grid; grid-template-columns:repeat(3,1fr); gap:16px;}
-.gallery__item{position:relative; aspect-ratio:4/3; border-radius:8px; overflow:hidden; cursor:pointer;}
-.gallery__item .ph{position:absolute; inset:0; transition:transform .4s;}
-.gallery__item:hover .ph{transform:scale(1.03);}
-.gallery__item span{position:absolute; left:10px; bottom:10px; z-index:2; font-size:12px; background:rgba(255,253,249,.9); padding:3px 9px; border-radius:999px; color:var(--text-muted);}
-
-.compare{display:grid; grid-template-columns:1fr 1fr; gap:20px;}
-.compare__item{position:relative; border-radius:10px; overflow:hidden; aspect-ratio:4/3; box-shadow:var(--shadow-soft); --pos:50%;}
-.compare__item .ph{position:absolute; inset:0;}
-.compare__before{clip-path:inset(0 calc(100% - var(--pos)) 0 0); z-index:2;}
-.compare__after{clip-path:inset(0 0 0 var(--pos)); z-index:1;}
-.compare__range{position:absolute; left:0; right:0; top:50%; transform:translateY(-50%); width:100%; z-index:4; accent-color:var(--brand); cursor:ew-resize;}
-.compare__divider{position:absolute; top:0; bottom:0; left:var(--pos); width:2px; background:#fff; z-index:3; box-shadow:0 0 0 1px rgba(46,42,38,.08); pointer-events:none;}
-.compare__handle{position:absolute; top:50%; left:var(--pos); transform:translate(-50%,-50%); width:34px; height:34px; border-radius:50%; background:#fff; color:var(--brand); display:grid; place-items:center; font-size:13px; z-index:5; box-shadow:var(--shadow-hover); pointer-events:none;}
-.compare__label{position:absolute; top:12px; z-index:6; font-size:11.5px; background:rgba(255,253,249,.92); color:var(--text); padding:3px 10px; border-radius:999px;}
-.compare__label--before{left:12px;}
-.compare__label--after{right:12px;}
-
-.split{display:grid; grid-template-columns:1.2fr 1fr; gap:40px; align-items:start;}
-.story h3{font-size:16px; margin:22px 0 8px; font-family:var(--font-sans); font-weight:600; color:var(--ink);}
-.story h3:first-child{margin-top:0;}
-.story p{color:var(--text-muted); font-size:14.5px; margin:0 0 10px;}
-.plan-box{background:var(--surface-2); border-radius:10px; padding:20px;}
-.plan-box .ph{aspect-ratio:4/3; border-radius:8px; position:relative; margin-bottom:12px;}
-.plan-box h4{font-size:14px; margin:0 0 6px; font-family:var(--font-sans); font-weight:600; color:var(--ink);}
-.plan-box p{font-size:12.5px; color:var(--text-muted); margin:0;}
-
-table.spec{width:100%; border-collapse:collapse; font-size:14px;}
-table.spec th,table.spec td{text-align:left; padding:13px 14px; border-bottom:1px solid var(--border);}
-table.spec th{font-size:12.5px; color:var(--text-muted); font-weight:500; background:var(--surface-2);}
-table.spec tr:first-child th:first-child{border-top-left-radius:8px;}
-table.spec tr:first-child th:last-child{border-top-right-radius:8px;}
-table.spec td{color:var(--text);}
-
-.designer-strip{display:flex; gap:18px; align-items:center; background:var(--surface); border:1px solid var(--border); border-radius:10px; padding:20px 24px; max-width:640px;}
-.designer-strip__avatar{width:64px; height:64px; flex:0 0 64px; border-radius:50%; background:linear-gradient(160deg,#F0E4D5,#D9C5AD); display:grid; place-items:center; font-family:var(--font-serif); font-size:22px; color:var(--brand);}
-.designer-strip h3{font-size:17px; margin:0 0 2px; font-weight:500;}
-.designer-strip p{font-size:13px; color:var(--text-muted); margin:0;}
-
-.related{display:grid; grid-template-columns:repeat(3,1fr); gap:24px;}
-.related .case-card{grid-column:span 1;}
-
-.service-detail{display:grid; grid-template-columns:1.05fr 1fr; gap:48px; padding:28px 0 8px; align-items:start;}
-.sd-gallery{position:sticky; top:100px;}
-.sd-main{aspect-ratio:1/1; border-radius:10px; overflow:hidden; position:relative; box-shadow:var(--shadow-soft);}
-.sd-main .ph{position:absolute; inset:0;}
-.sd-thumbs{display:grid; grid-template-columns:repeat(4,1fr); gap:10px; margin-top:12px;}
-.sd-thumb{aspect-ratio:1/1; border-radius:8px; overflow:hidden; padding:0; cursor:pointer; border:2px solid transparent; background:transparent; transition:.2s; position:relative;}
-.sd-thumb .ph{position:absolute; inset:0;}
-.sd-thumb:hover{border-color:var(--border);}
-.sd-thumb.is-active{border-color:var(--brand);}
-.sd-info h1{font-size:clamp(26px,3.2vw,36px); margin-bottom:10px; font-weight:500;}
-.sd-sub{color:var(--text-muted); font-size:15px; margin:0 0 18px;}
-.sd-price{display:flex; align-items:baseline; gap:12px; flex-wrap:wrap; background:var(--surface-2); border-radius:10px; padding:16px 18px; margin-bottom:24px;}
-.sd-price__label{font-size:13px; color:var(--text-muted);}
-.sd-price strong{font-family:var(--font-serif); font-size:24px; color:var(--brand); font-weight:500;}
-.sd-price__note{font-size:12px; color:var(--text-muted); width:100%;}
-.sd-option{margin-bottom:20px;}
-.sd-option h4{font-size:14px; font-family:var(--font-sans); font-weight:600; margin:0 0 10px; color:var(--ink);}
-.sd-option__list{display:flex; gap:10px; flex-wrap:wrap;}
-.opt{padding:9px 16px; border-radius:999px; border:1px solid var(--border); background:var(--surface); color:var(--text-muted); font-size:13.5px; cursor:pointer; transition:.2s;}
-.opt:hover{border-color:var(--brand); color:var(--brand);}
-.opt.is-active{background:var(--brand); border-color:var(--brand); color:#fff;}
-.sd-summary{font-size:13.5px; color:var(--text-muted); background:var(--surface); border:1px dashed var(--border); border-radius:8px; padding:12px 16px; margin:6px 0 20px;}
-.sd-actions{display:flex; gap:12px; flex-wrap:wrap; margin-bottom:12px;}
-.sd-hint{font-size:12.5px; color:var(--text-muted); margin:0;}
-
-.modal{position:fixed; inset:0; z-index:200; background:#1E1A16; display:none;}
-.modal.is-open{display:flex; flex-direction:column;}
-.modal__bar{display:flex; align-items:center; justify-content:space-between; gap:16px; padding:14px 22px; color:#fff; background:rgba(30,26,22,.9); flex:0 0 auto;}
-.modal__bar h3{font-size:16px; font-family:var(--font-sans); font-weight:500; color:#fff; margin:0;}
-.modal__close{background:transparent; border:1px solid rgba(255,255,255,.3); color:#fff; width:38px; height:38px; border-radius:50%; cursor:pointer; font-size:18px;}
-.modal__close:hover{background:rgba(255,255,255,.12);}
-#pano{flex:1; background:#2A2521; position:relative;}
-.modal__fallback{position:absolute; inset:0; display:none; place-items:center; color:#C9BEB2; text-align:center; padding:32px; font-size:14px;}
-.modal__fallback.is-show{display:grid;}
-.modal__rooms{display:flex; gap:8px; overflow-x:auto; padding:12px 22px; background:rgba(30,26,22,.9); flex:0 0 auto; scrollbar-width:none;}
-.modal__rooms::-webkit-scrollbar{display:none;}
-.room-btn{flex:0 0 auto; padding:8px 18px; border-radius:999px; font-size:13.5px; background:rgba(255,255,255,.08); border:1px solid rgba(255,255,255,.16); color:#E8DED1; cursor:pointer; transition:.2s;}
-.room-btn:hover{background:rgba(255,255,255,.16);}
-.room-btn.is-active{background:var(--accent); border-color:var(--accent); color:#fff;}
-.modal__hint{position:absolute; left:50%; bottom:16px; transform:translateX(-50%); background:rgba(30,26,22,.8); color:#E8DED1; font-size:12.5px; padding:8px 16px; border-radius:999px; z-index:5; pointer-events:none; transition:opacity .5s;}
-
-@media (max-width:1024px){
-  .hero{padding:40px 0 64px;}
-  .hero__grid{grid-template-columns:1fr; gap:40px;}
-  .hero__visual .ph{aspect-ratio:16/11;}
-  .trust-strip .wrap{display:grid; grid-template-columns:1fr 1fr; gap:12px 20px;}
-  .works,.designers,.services,.flow,.insights{padding:64px 0;}
-  .works__grid{grid-template-columns:1fr 1fr; gap:16px;}
-  .works__grid .case-card,
-  .works__grid .case-card:nth-child(1),
-  .works__grid .case-card:nth-child(2){grid-column:span 1;}
-  .works__grid .case-card:nth-child(1) .case-card__media,
-  .works__grid .case-card:nth-child(2) .case-card__media{aspect-ratio:4/3;}
-  .designer-row{grid-template-columns:60px 1fr; gap:18px;}
-  .designer-row__avatar{width:60px; height:60px; font-size:22px;}
-  .designer-row__link{grid-column:2; font-size:13px;}
-  .services__grid{grid-template-columns:1fr;}
-  .flow__steps{grid-template-columns:repeat(3,1fr); gap:28px 16px;}
-  .flow__steps::before{display:none;}
-  .quotes-strip__grid{grid-template-columns:1fr; gap:24px;}
-  .insights__grid,.related{grid-template-columns:1fr 1fr;}
-  .cta__grid{grid-template-columns:1fr; gap:36px;}
-  .footer__grid{grid-template-columns:1fr 1fr;}
-  .split{grid-template-columns:1fr;}
-  .gallery{grid-template-columns:1fr 1fr;}
-  .service-detail{grid-template-columns:1fr; gap:32px;}
-  .sd-gallery{position:static;}
-  .compare{grid-template-columns:1fr;}
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body {
+  font-family: var(--font-sans);
+  background-color: var(--bg-body);
+  color: var(--text-main);
+  font-size: 14px;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
 }
-@media (max-width:768px){
-  .nav__links,.nav__tel{display:none;}
-  .nav__links.is-open{display:flex; position:absolute; top:76px; left:0; right:0; flex-direction:column; background:var(--surface); padding:16px 24px 24px; gap:4px; border-bottom:1px solid var(--border); box-shadow:var(--shadow-soft);}
-  .nav__links.is-open a{padding:11px 0; border-bottom:1px solid var(--border);}
-  .burger{display:flex;}
-  .nav__actions .btn--primary{display:none;}
-  .works,.designers,.services,.flow,.insights{padding:56px 0;}
-  .works__grid,.related{grid-template-columns:1fr 1fr; gap:14px;}
-  .insights__grid{grid-template-columns:1fr;}
-  .flow__steps{grid-template-columns:1fr 1fr;}
-  .footer__grid{grid-template-columns:1fr; gap:28px;}
-  .cta{padding:64px 0;}
-  .lead-form{padding:20px;}
-  .gallery{grid-template-columns:1fr;}
-  .float{bottom:82px; right:16px;}
-  .float__btn{width:46px; height:46px; font-size:18px;}
-  .mobile-bar{display:flex; position:fixed; left:0; right:0; bottom:0; z-index:80; background:rgba(255,253,249,.96); backdrop-filter:blur(10px); border-top:1px solid var(--border); padding:10px 14px calc(10px + env(safe-area-inset-bottom)); gap:10px;}
-  .mobile-bar .btn{flex:1; padding:12px 10px; font-size:14px;}
-  .tour-hero{aspect-ratio:4/3;}
-  .tour-hero__actions{right:14px; bottom:14px; flex-direction:column;}
-  .modal__bar h3{font-size:14px;}
-  .detail__sec{padding:44px 0;}
-  .designer-strip{flex-direction:column; text-align:center;}
+a { text-decoration: none; color: inherit; }
+button { cursor: pointer; border: none; font-family: inherit; background: none; }
+img { max-width: 100%; display: block; }
+.fade-up { opacity: 0; transform: translateY(30px); transition: opacity 0.8s ease, transform 0.8s ease; }
+.fade-up.visible { opacity: 1; transform: translateY(0); }
+.btn-black { background: var(--ink-dark); color: #fff; padding: 16px 24px; font-size: 13px; font-weight: 500; letter-spacing: 1px; width: 100%; transition: background 0.3s; text-align: center; }
+.btn-black:hover { background: #333; }
+.btn-outline { background: transparent; border: 1px solid var(--ink-dark); color: var(--ink-dark); padding: 14px 24px; font-size: 13px; font-weight: 500; letter-spacing: 1px; width: 100%; transition: all 0.3s; text-align: center; }
+.btn-outline:hover { background: var(--ink-dark); color: #fff; }
+/* ============================================================
+   HEADER & MOBILE NAV
+   ============================================================ */
+.header { background: rgba(255,255,255,0.95); backdrop-filter: blur(10px); border-bottom: 1px solid var(--border-light); position: sticky; top: 0; z-index: 100; transition: box-shadow 0.3s; }
+.header:hover { box-shadow: 0 4px 20px rgba(0,0,0,0.03); }
+.header-inner { max-width: var(--max-width); margin: 0 auto; display: flex; align-items: center; justify-content: space-between; padding: 0 24px; height: 80px; }
+.logo { font-family: var(--font-serif); font-size: 24px; font-weight: 600; letter-spacing: 2px; display: flex; align-items: center; gap: 8px; color: var(--ink-dark); z-index: 105; }
+.header-nav { display: flex; align-items: center; gap: 36px; font-size: 13px; font-weight: 500; letter-spacing: 1px; }
+.nav-link { transition: color 0.2s; color: var(--text-main); position: relative; padding-bottom: 4px; cursor: pointer;}
+.nav-link::after { content: ''; position: absolute; bottom: 0; left: 0; width: 0; height: 1px; background: var(--ink-dark); transition: width 0.3s; }
+.nav-link:hover::after { width: 100%; }
+.header-actions { display: flex; align-items: center; gap: 24px; z-index: 105;}
+.lang-switch { display: flex; align-items: center; gap: 12px; font-size: 12px; color: var(--text-light); }
+.lang-btn { cursor: pointer; transition: color 0.2s; font-weight: 400; }
+.lang-btn.active { color: var(--ink-dark); font-weight: 600; }
+.btn-quote { border: 1px solid var(--ink-dark); padding: 10px 20px; font-size: 12px; letter-spacing: 1px; transition: all 0.3s; color: var(--ink-dark); font-weight: 500; display: none; }
+.btn-quote:hover { background: var(--ink-dark); color: #fff; }
+.cart-icon { position: relative; cursor: pointer; display: flex; align-items: center; justify-content: center; }
+.cart-count { position: absolute; top: -6px; right: -10px; background: var(--gold-accent); color: #fff; font-size: 10px; font-weight: 600; width: 18px; height: 18px; display: flex; align-items: center; justify-content: center; border-radius: 50%; transition: transform 0.2s; }
+/* 汉堡菜单按钮 */
+.mobile-menu-btn { display: none; font-size: 24px; cursor: pointer; color: var(--ink-dark); }
+/* 移动端侧滑菜单 */
+.mobile-nav { position: fixed; inset: 0; background: #fff; z-index: 99; display: flex; flex-direction: column; justify-content: center; align-items: center; gap: 30px; opacity: 0; visibility: hidden; transition: all 0.3s; }
+.mobile-nav.show { opacity: 1; visibility: visible; }
+.mobile-nav a { font-family: var(--font-serif); font-size: 24px; color: var(--ink-dark); }
+.mobile-nav .lang-switch { margin-top: 20px; font-size: 16px; }
+/* ============================================================
+   HERO
+   ============================================================ */
+.hero-banner { width: 100%; height: 80vh; min-height: 600px; display: flex; align-items: center; position: relative; background: #F0EBE1; overflow: hidden; }
+.hero-image { position: absolute; top: 0; right: 0; width: 70%; height: 100%; object-fit: cover; object-position: center; }
+.hero-overlay { position: absolute; inset: 0; background: linear-gradient(90deg, rgba(240,235,225,1) 40%, rgba(240,235,225,0) 100%); z-index: 1; }
+.hero-content { position: relative; z-index: 2; max-width: var(--max-width); margin: 0 auto; width: 100%; padding: 0 24px; }
+.hero-text-box { max-width: 480px; }
+.hero-subtitle { font-size: 12px; letter-spacing: 3px; text-transform: uppercase; color: var(--text-light); margin-bottom: 20px; display: block; font-weight: 500;}
+.hero-title { font-family: var(--font-serif); font-size: 56px; line-height: 1.1; font-weight: 400; margin-bottom: 24px; color: var(--ink-dark); }
+.hero-desc { color: #555; margin-bottom: 40px; font-size: 15px; line-height: 1.8; }
+.hero-btn { display: inline-block; background: var(--ink-dark); color: #fff; padding: 18px 48px; font-size: 13px; letter-spacing: 2px; transition: all 0.3s; font-weight: 500;}
+.hero-btn:hover { background: var(--gold-accent); color: #000; }
+/* ============================================================
+   PRODUCT GRID
+   ============================================================ */
+.toolbar { max-width: var(--max-width); margin: 80px auto 30px; padding: 0 24px; display: flex; justify-content: space-between; align-items: flex-end; border-bottom: 1px solid var(--border-light); padding-bottom: 20px; }
+.filter-pills { display: flex; gap: 32px; overflow-x: auto; scrollbar-width: none; }
+.pill { font-size: 14px; color: var(--text-light); padding-bottom: 20px; position: relative; white-space: nowrap; transition: color 0.2s; }
+.pill.active { color: var(--ink-dark); font-weight: 500; }
+.pill.active::after { content: ''; position: absolute; bottom: -1px; left: 0; right: 0; height: 2px; background: var(--ink-dark); }
+.sort-dropdown { padding: 8px 12px; border: none; background: transparent; font-size: 13px; outline: none; cursor: pointer; color: var(--text-main); font-weight: 500;}
+.product-section { max-width: var(--max-width); margin: 0 auto 80px; padding: 0 24px; }
+.product-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 60px 30px; }
+.p-card { background: transparent; display: flex; flex-direction: column; position: relative; cursor: pointer; }
+.p-image-box { width: 100%; aspect-ratio: 4/5; background: #F5F5F5; margin-bottom: 24px; overflow: hidden; position: relative; }
+.p-image-box img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.8s ease, opacity 0.4s ease; mix-blend-mode: multiply; position: absolute; top: 0; left: 0; }
+.p-image-box img.primary { opacity: 1; z-index: 1; }
+.p-image-box img.secondary { opacity: 0; z-index: 2; }
+.p-card:hover .p-image-box img.primary { opacity: 0; }
+.p-card:hover .p-image-box img.secondary { opacity: 1; }
+.p-card:hover .p-image-box img { transform: scale(1.04); }
+.badge { position: absolute; top: 16px; left: 16px; background: #fff; color: var(--ink-dark); font-size: 10px; padding: 6px 12px; letter-spacing: 1px; text-transform: uppercase; font-weight: 600; z-index: 3; }
+.swatches { display: flex; gap: 8px; margin-bottom: 12px; }
+.swatch { width: 14px; height: 14px; border-radius: 50%; border: 1px solid rgba(0,0,0,0.15); cursor: pointer; transition: transform 0.2s; }
+.swatch:hover { transform: scale(1.2); }
+.rating-row { display: flex; align-items: center; gap: 8px; margin-bottom: 8px; }
+.stars { color: var(--gold-accent); font-size: 12px; letter-spacing: 2px; }
+.rating-num { color: var(--text-light); font-size: 12px; }
+.p-title { font-family: var(--font-serif); font-size: 20px; font-weight: 400; margin-bottom: 8px; color: var(--ink-dark); }
+.p-price { font-size: 16px; font-weight: 500; color: var(--ink-dark); display: flex; align-items: center; gap: 12px;}
+.orig-price { text-decoration: line-through; color: var(--text-light); font-size: 14px; font-weight: 400;}
+.p-action { margin-top: 16px; opacity: 0; transform: translateY(10px); transition: all 0.3s ease; }
+.p-card:hover .p-action { opacity: 1; transform: translateY(0); }
+/* ============================================================
+   PROJECTS & PROCESS
+   ============================================================ */
+.projects-section { max-width: var(--max-width); margin: 120px auto; padding: 0 24px; }
+.section-header { text-align: center; margin-bottom: 60px; }
+.section-header h2 { font-family: var(--font-serif); font-size: 42px; font-weight: 400; color: var(--ink-dark); margin-bottom: 16px;}
+.section-header p { font-size: 15px; color: var(--text-light); max-width: 600px; margin: 0 auto; }
+.projects-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 30px; }
+.project-card { position: relative; overflow: hidden; aspect-ratio: 3/4; cursor: pointer; }
+.project-card img { width: 100%; height: 100%; object-fit: cover; transition: transform 1s ease; }
+.project-card:hover img { transform: scale(1.05); }
+.project-overlay { position: absolute; inset: 0; background: linear-gradient(to top, rgba(0,0,0,0.8) 0%, rgba(0,0,0,0) 50%); display: flex; flex-direction: column; justify-content: flex-end; padding: 40px 30px; color: #fff; opacity: 0.9; transition: opacity 0.3s; }
+.project-card:hover .project-overlay { opacity: 1; }
+.project-tag { font-size: 11px; letter-spacing: 2px; text-transform: uppercase; margin-bottom: 8px; color: var(--gold-accent); }
+.project-title { font-family: var(--font-serif); font-size: 24px; font-weight: 400; }
+.process-section { background: #fff; padding: 120px 24px; border-top: 1px solid var(--border-light); border-bottom: 1px solid var(--border-light); }
+.process-container { max-width: var(--max-width); margin: 0 auto; }
+.process-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 30px; margin-top: 60px; position: relative; }
+.process-grid::before { content: ''; position: absolute; top: 40px; left: 10%; right: 10%; height: 1px; background: #e0e0e0; z-index: 1; }
+.process-step { position: relative; z-index: 2; text-align: center; }
+.step-num { width: 80px; height: 80px; background: #fff; border: 1px solid var(--border-light); border-radius: 50%; display: flex; align-items: center; justify-content: center; font-family: var(--font-serif); font-size: 24px; color: var(--gold-accent); margin: 0 auto 24px; transition: all 0.3s; }
+.process-step:hover .step-num { background: var(--ink-dark); color: #fff; border-color: var(--ink-dark); }
+.step-title { font-size: 16px; font-weight: 600; margin-bottom: 12px; color: var(--ink-dark); }
+.step-desc { font-size: 13px; color: var(--text-light); line-height: 1.6; }
+/* ============================================================
+   CONTACT (暗黑区 & 真实文件上传)
+   ============================================================ */
+.contact-section { background-color: var(--dark-bg); color: #fff; padding: 120px 24px; }
+.contact-container { max-width: var(--max-width); margin: 0 auto; display: grid; grid-template-columns: 1.2fr 1fr; gap: 100px; }
+.form-side .section-tag { font-size: 12px; letter-spacing: 3px; color: var(--gold-accent); text-transform: uppercase; margin-bottom: 20px; display: block; font-weight: 500;}
+.form-side h2 { font-family: var(--font-serif); font-size: 48px; line-height: 1.15; font-weight: 400; margin-bottom: 24px; }
+.form-side p { font-size: 15px; color: #999; margin-bottom: 56px; max-width: 90%; line-height: 1.8; }
+.inquiry-form { display: flex; flex-direction: column; gap: 36px; }
+.form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 32px; }
+.form-group { display: flex; flex-direction: column; gap: 10px; }
+.form-group label { font-size: 12px; color: #888; text-transform: uppercase; letter-spacing: 1px; }
+.form-control { background: transparent; border: none; border-bottom: 1px solid var(--dark-border); color: #fff; padding: 12px 0; font-size: 16px; outline: none; transition: border-color 0.3s; font-family: var(--font-sans); }
+.form-control::placeholder { color: #444; }
+.form-control:focus { border-bottom-color: var(--gold-accent); }
+select.form-control { appearance: none; cursor: pointer; }
+select.form-control option { background: var(--dark-surface); color: #fff; }
+textarea.form-control { resize: vertical; min-height: 100px; }
+/* 真实上传框 */
+.upload-box { border: 1px dashed var(--dark-border); padding: 24px; text-align: center; cursor: pointer; transition: border-color 0.3s; position: relative; overflow: hidden; }
+.upload-box:hover { border-color: var(--gold-accent); }
+.upload-box input[type="file"] { position: absolute; inset: 0; opacity: 0; cursor: pointer; width: 100%; height: 100%; }
+.upload-box p { margin: 0; font-size: 13px; color: #666; pointer-events: none; }
+.upload-box span { color: var(--gold-accent); text-decoration: underline; }
+.upload-box.file-selected { border-color: var(--gold-accent); background: rgba(201, 168, 106, 0.05); }
+.upload-box.file-selected p { color: var(--gold-accent); }
+.btn-submit { background: var(--gold-accent); color: #000; padding: 18px 40px; font-size: 14px; font-weight: 600; letter-spacing: 2px; border: none; cursor: pointer; transition: all 0.3s; width: max-content; margin-top: 16px; }
+.btn-submit:hover { background: var(--gold-hover); }
+.info-side { padding-left: 60px; border-left: 1px solid var(--dark-border); }
+.info-side h3 { font-size: 20px; font-weight: 500; margin-bottom: 30px; letter-spacing: 1px; }
+.contact-list { list-style: none; display: flex; flex-direction: column; gap: 16px; margin-bottom: 50px; }
+.contact-list li { display: flex; align-items: flex-start; gap: 12px; font-size: 14px; color: #ddd; line-height: 1.5; }
+.contact-list svg { width: 18px; height: 18px; color: var(--gold-accent); flex-shrink: 0; margin-top: 4px; }
+.trade-terms { margin-top: 40px; padding-top: 30px; border-top: 1px solid var(--dark-border); }
+.trade-terms span { font-size: 12px; color: #666; display: block; margin-bottom: 20px; letter-spacing: 1px;}
+.term-tags { display: flex; gap: 16px; }
+.term-tag { border: 1px solid var(--dark-border); padding: 8px 20px; font-size: 12px; letter-spacing: 1px; color: #888; transition: all 0.3s; }
+.term-tag:hover { border-color: var(--gold-accent); color: var(--gold-accent); }
+/* ============================================================
+   MODAL & CART
+   ============================================================ */
+.modal-overlay { position: fixed; inset: 0; background: rgba(0,0,0,0.8); z-index: 1000; display: none; justify-content: center; align-items: center; padding: 20px; backdrop-filter: blur(8px); }
+.modal-overlay.show { display: flex; }
+.modal-content { background: #fff; width: 100%; max-width: 1300px; max-height: 92vh; overflow-y: auto; position: relative; display: grid; grid-template-columns: 1fr 1fr 360px; gap: 50px; padding: 60px; }
+.close-modal { position: absolute; top: 24px; right: 30px; font-size: 28px; color: var(--text-light); cursor: pointer; transition: color 0.2s; z-index: 10;}
+.close-modal:hover { color: var(--ink-dark); }
+.modal-img-col { display: flex; flex-direction: column; gap: 20px; }
+.main-img-box { width: 100%; aspect-ratio: 4/5; background: #F5F5F5; display: flex; align-items: center; justify-content: center; overflow: hidden; }
+.main-img-box img { width: 100%; height: 100%; object-fit: cover; mix-blend-mode: multiply; }
+.thumbnail-list { display: flex; gap: 12px; overflow-x: auto; }
+.thumbnail-list img { width: 80px; height: 100px; object-fit: cover; background: #F5F5F5; cursor: pointer; border: 2px solid transparent; opacity: 0.6; transition: all 0.2s; }
+.thumbnail-list img.active, .thumbnail-list img:hover { opacity: 1; border-color: var(--ink-dark); }
+.modal-info-col { display: flex; flex-direction: column; }
+.modal-brand { font-size: 11px; letter-spacing: 2px; text-transform: uppercase; color: var(--text-light); margin-bottom: 12px; }
+.modal-title { font-family: var(--font-serif); font-size: 36px; line-height: 1.2; font-weight: 400; margin-bottom: 16px; color: var(--ink-dark); }
+.modal-rating { display: flex; align-items: center; gap: 8px; font-size: 13px; margin-bottom: 24px; }
+.modal-price-box { display: flex; align-items: flex-end; margin-bottom: 30px; }
+.modal-price-box .price { font-size: 28px; font-weight: 500; }
+.modal-price-box .original { font-size: 16px; text-decoration: line-through; color: var(--text-light); margin-left: 12px; margin-bottom: 4px; }
+.divider { height: 1px; background: var(--border-light); margin: 30px 0; }
+.feature-bullets { list-style: none; padding: 0; font-size: 14px; color: var(--text-main); }
+.feature-bullets li { position: relative; padding-left: 24px; margin-bottom: 14px; }
+.feature-bullets li::before { content: '✓'; position: absolute; left: 0; color: var(--gold-accent); font-weight: bold; }
+/* 尺寸占位图 */
+.dimension-box { background: #FAFAFA; padding: 24px; margin-top: 30px; border: 1px solid var(--border-light); }
+.dimension-box h4 { font-size: 13px; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 16px; }
+.dimension-placeholder { width: 100%; min-height: 160px; border-bottom: 1px dashed #ccc; position: relative; display: flex; justify-content: center; align-items: center; flex-direction: column; padding-bottom: 5px;}
+.dimension-text { font-size: 18px; font-weight: 600; color: var(--ink-dark); font-family: var(--font-serif); z-index: 2; }
+.dimension-placeholder::before { content: '↔'; font-size: 14px; color: #999; position: absolute; bottom: -8px; left: 50%; transform: translateX(-50%); background: #FAFAFA; padding: 0 5px;}
+.dimension-side { position: absolute; right: -10px; top: 10%; bottom: 10%; border-right: 1px dashed #ccc; display: flex; align-items: center; }
+.dimension-side::after { content: '↕'; font-size: 14px; color: #999; transform: rotate(0deg); background: #FAFAFA; padding: 5px 0; position: absolute; right: -9px; }
+.compare-box { display: flex; gap: 16px; margin-top: 30px; }
+.compare-item { flex: 1; background: #FAFAFA; padding: 20px; border: 1px solid var(--border-light); }
+.compare-item.ours { border-color: var(--ink-dark); background: #fff; box-shadow: 0 4px 15px rgba(0,0,0,0.05); }
+.compare-item h5 { font-size: 12px; margin-bottom: 12px; color: var(--text-light); text-transform: uppercase; text-align: center;}
+.compare-item ul { list-style: none; padding: 0; font-size: 12px; color: var(--text-light); }
+.compare-item.ours ul { color: var(--text-main); }
+.compare-item ul li { margin-bottom: 8px; }
+.compare-item ul li::before { content: '•'; margin-right: 6px; }
+.compare-item.ours ul li::before { content: '✓'; color: #2E7D32; font-weight: bold; }
+.modal-buy-col { border: 1px solid var(--border-light); padding: 30px; height: fit-content; position: sticky; top: 20px; }
+.buy-price { font-size: 28px; font-weight: 500; margin-bottom: 12px; }
+.buy-delivery { font-size: 13px; color: var(--text-light); margin-bottom: 24px; line-height: 1.6; }
+.buy-stock { font-size: 13px; color: #2E7D32; margin-bottom: 24px; font-weight: 500; display: flex; align-items: center; gap: 8px; }
+.buy-stock::before { content: ''; display: block; width: 8px; height: 8px; background: #2E7D32; border-radius: 50%; }
+.buy-qty { padding: 14px; border: 1px solid var(--border-light); width: 100%; margin-bottom: 24px; background: #fff; outline: none; cursor: pointer; }
+.buy-actions { display: flex; flex-direction: column; gap: 12px; }
+.cart-drawer { position: fixed; top: 0; right: 0; bottom: 0; width: 100%; max-width: 400px; background: #fff; z-index: 2001; transform: translateX(100%); transition: transform 0.4s cubic-bezier(0.25, 1, 0.5, 1); display: flex; flex-direction: column; }
+.cart-drawer.show { transform: translateX(0); }
+.cart-drawer-overlay { position: fixed; inset: 0; background: rgba(0,0,0,0.5); z-index: 2000; opacity: 0; visibility: hidden; transition: all 0.3s; backdrop-filter: blur(4px); }
+.cart-drawer-overlay.show { opacity: 1; visibility: visible; }
+/* Toast 成功提示 */
+.toast { position: fixed; bottom: 30px; left: 50%; transform: translateX(-50%) translateY(20px); background: var(--ink-dark); color: #fff; padding: 16px 32px; border-radius: 4px; font-size: 14px; box-shadow: 0 10px 30px rgba(0,0,0,0.2); z-index: 3000; opacity: 0; visibility: hidden; transition: all 0.3s; display: flex; align-items: center; gap: 12px;}
+.toast.show { transform: translateX(-50%) translateY(0); opacity: 1; visibility: visible; }
+.toast svg { color: var(--gold-accent); }
+/* Back to Top */
+.back-to-top { position: fixed; bottom: 30px; right: 30px; width: 44px; height: 44px; background: #fff; border: 1px solid var(--border-light); border-radius: 50%; display: flex; align-items: center; justify-content: center; cursor: pointer; z-index: 900; opacity: 0; visibility: hidden; transition: all 0.3s; box-shadow: 0 4px 12px rgba(0,0,0,0.1); color: var(--ink-dark); }
+.back-to-top.show { opacity: 1; visibility: visible; }
+.back-to-top:hover { background: var(--ink-dark); color: #fff; }
+/* Footer */
+.footer { background: #050505; color: #666; padding: 60px 24px 40px; text-align: center; font-size: 13px; border-top: 1px solid var(--dark-border);}
+.footer-logo { font-family: var(--font-serif); font-size: 24px; color: #fff; letter-spacing: 2px; margin-bottom: 20px; }
+/* RESPONSIVE */
+@media (max-width: 1024px) {
+  .modal-content { grid-template-columns: 1fr; padding: 40px 20px; gap: 30px; }
+  .contact-container { grid-template-columns: 1fr; gap: 60px; }
+  .info-side { padding-left: 0; border-left: none; border-top: 1px solid var(--dark-border); padding-top: 40px; }
+  .hero-overlay { background: linear-gradient(90deg, rgba(240,235,225,0.9) 30%, rgba(240,235,225,0) 100%); }
+  .projects-grid { grid-template-columns: repeat(2, 1fr); }
+  .process-grid { grid-template-columns: repeat(2, 1fr); gap: 40px; }
+  .process-grid::before { display: none; }
 }
-@media (max-width:420px){
-  .works__grid,.related{grid-template-columns:1fr;}
+@media (max-width: 768px) {
+  .header-nav { display: none; }
+  .btn-quote { display: none; }
+  .mobile-menu-btn { display: block; }
+  .product-grid { grid-template-columns: repeat(2, 1fr); gap: 20px 10px;}
+  .form-row { grid-template-columns: 1fr; }
+  .hero-title { font-size: 38px; }
+  .hero-image { width: 100%; opacity: 0.2; }
+  .hero-text-box { margin: 0 auto; text-align: center; }
+  .p-action { opacity: 1; transform: translateY(0); }
+  .projects-grid { grid-template-columns: 1fr; }
+  .process-grid { grid-template-columns: 1fr; }
 }
 </style>
 </head>
 <body>
-
-<header class="nav" id="nav">
-  <div class="nav__inner">
-    <a href="#" class="logo" onclick="goHome();return false;" aria-label="奥卡橱柜衣柜全屋定制设计 AOKA">
-      <svg class="logo__mark" viewBox="0 0 34 34" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-        <rect x="6" y="6" width="22" height="22" rx="2" stroke="#8B6B4F" stroke-width="1.8"/>
-        <line x1="17" y1="6" x2="17" y2="28" stroke="#C97B5A" stroke-width="1.8"/>
-        <circle cx="24" cy="12" r="1.6" fill="#8B6B4F"/>
-      </svg>
-      <span class="logo__text">
-        <span class="logo__en">AOKA</span>
-        <span class="logo__cn">奥卡全屋定制</span>
-      </span>
+<!-- Header -->
+<header class="header">
+  <div class="header-inner">
+    <a href="#" class="logo" onclick="scrollToTop(event)">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path><polyline points="9 22 9 12 15 12 15 22"></polyline></svg>
+      YOULIGE
     </a>
-    <nav class="nav__links" id="navLinks">
-      <a href="#works" onclick="goHome('#works');return false;">定制作品</a>
-      <a href="#designers" onclick="goHome('#designers');return false;">设计团队</a>
-      <a href="#services" onclick="goHome('#services');return false;">定制服务</a>
-      <a href="#flow" onclick="goHome('#flow');return false;">服务流程</a>
-      <a href="#insights" onclick="goHome('#insights');return false;">设计观点</a>
-    </nav>
-    <div class="nav__actions">
-      <a href="tel:4000000000" class="nav__tel">400-000-0000</a>
-      <a href="#quote" class="btn btn--primary btn--sm" onclick="goHome('#quote');return false;">预约免费量尺</a>
+    <div class="header-nav">
+      <a href="#productGrid" class="nav-link" data-i18n="nav.products">产品中心</a>
+      <a href="#projects" class="nav-link" data-i18n="nav.projects">项目案例</a>
+      <a href="#process" class="nav-link" data-i18n="nav.process">合作流程</a>
+      <a href="#contact" class="nav-link" data-i18n="nav.contact">联系我们</a>
     </div>
-    <button class="burger" id="burger" aria-label="菜单"><span></span></button>
+    <div class="header-actions">
+      <div class="lang-switch" style="display: none;" id="desktop-lang">
+        <span class="lang-btn active" onclick="setLanguage('zh')">中文</span>
+        <span style="color:#ccc;">|</span>
+        <span class="lang-btn" onclick="setLanguage('en')">EN</span>
+      </div>
+      <a href="#contact" class="btn-quote" data-i18n="nav.quote">获取报价</a>
+
+      <div class="cart-icon" onclick="toggleCart()">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path><line x1="3" y1="6" x2="21" y2="6"></line><path d="M16 10a4 4 0 0 1-8 0"></path></svg>
+        <span class="cart-count" id="cartCount">0</span>
+      </div>
+
+      <!-- 移动端汉堡菜单图标 -->
+      <div class="mobile-menu-btn" onclick="toggleMobileNav()" aria-label="菜单">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><line x1="3" y1="7" x2="21" y2="7"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="17" x2="21" y2="17"/></svg>
+      </div>
+    </div>
   </div>
 </header>
-
-<main>
-<section class="view is-active" id="view-home">
-
-  <div class="hero">
-    <div class="wrap hero__grid">
-      <div class="hero__copy">
-        <div class="eyebrow">AOKA · 橱柜衣柜全屋定制设计</div>
-        <h1>把每一寸，<br>都定制得刚刚好</h1>
-        <p class="hero__sub">橱柜 · 衣柜 · 全屋定制。主案设计师全程负责，从量尺到安装，一套方案落地。</p>
-        <div class="hero__cta">
-          <a href="#quote" class="btn btn--primary" onclick="goHome('#quote');return false;">预约免费量尺</a>
-          <a href="#works" class="btn btn--ghost" onclick="goHome('#works');return false;">看定制作品</a>
-        </div>
-        <div class="hero__trust">已落地 <b>180+</b> 套定制私宅 · 广州 / 佛山 / 深圳</div>
-      </div>
-      <figure class="hero__visual">
-        <div class="ph"><span class="ph__label">定制实景占位</span></div>
-        <figcaption>天河区 · 89㎡ 奶油风三居 / 主案设计师 林工</figcaption>
-      </figure>
+<!-- 移动端全屏菜单 -->
+<div class="mobile-nav" id="mobileNav">
+  <a href="#productGrid" onclick="toggleMobileNav()" data-i18n="nav.products">产品中心</a>
+  <a href="#projects" onclick="toggleMobileNav()" data-i18n="nav.projects">项目案例</a>
+  <a href="#process" onclick="toggleMobileNav()" data-i18n="nav.process">合作流程</a>
+  <a href="#contact" onclick="toggleMobileNav()" data-i18n="nav.contact">联系我们</a>
+  <div class="lang-switch" style="display: flex; margin-top: 20px;">
+    <span class="lang-btn active" onclick="setLanguage('zh'); toggleMobileNav();">中文</span>
+    <span style="color:#ccc;">|</span>
+    <span class="lang-btn" onclick="setLanguage('en'); toggleMobileNav();">EN</span>
+  </div>
+</div>
+<!-- Hero -->
+<div class="hero-banner">
+  <div class="hero-overlay"></div>
+  <img src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?q=80&w=2000&auto=format&fit=crop" class="hero-image" alt="Luxury interior with bespoke furniture">
+  <div class="hero-content">
+    <div class="hero-text-box fade-up">
+      <span class="hero-subtitle" data-i18n="hero.subtitle">高级定制制造</span>
+      <h1 class="hero-title" data-i18n="hero.title">为现代空间铸就经典设计</h1>
+      <p class="hero-desc" data-i18n="hero.desc">探索我们精心挑选的高端座椅与办公家具系列。采用卓越材料制成，适用于全球住宅和商业空间。</p>
+      <a href="#productGrid" class="hero-btn" data-i18n="hero.btn">探索高定系列</a>
     </div>
   </div>
-
-  <div class="trust-strip">
-    <div class="wrap">
-      <span>主案设计师全程负责</span>
-      <span>橱柜衣柜全屋定制</span>
-      <span>落地还原度优先</span>
-      <span>安装售后闭环</span>
-    </div>
+</div>
+<!-- Toolbar -->
+<div class="toolbar" id="productGrid">
+  <div class="filter-pills">
+    <button class="pill active" data-filter="all" data-i18n="filter.all">全部产品</button>
+    <button class="pill" data-filter="desk" data-i18n="filter.desk">办公桌系列</button>
+    <button class="pill" data-filter="dining" data-i18n="filter.dining">餐椅</button>
+    <button class="pill" data-filter="lounge" data-i18n="filter.lounge">休闲椅</button>
+    <button class="pill" data-filter="office" data-i18n="filter.office">办公椅</button>
   </div>
-
-  <section class="works" id="works">
-    <div class="wrap">
-      <div class="works__head">
-        <div>
-          <div class="eyebrow">Selected Works</div>
-          <h2>精选定制作品</h2>
-        </div>
-        <div class="tabs" id="caseTabs">
-          <button class="tab is-active" data-cat="all">全部</button>
-          <button class="tab" data-cat="whole">全屋</button>
-          <button class="tab" data-cat="living">客厅</button>
-          <button class="tab" data-cat="bedroom">卧室</button>
-          <button class="tab" data-cat="kitchen">餐厨</button>
-          <button class="tab" data-cat="soft">软装</button>
-        </div>
-      </div>
-      <div class="works__grid" id="caseGrid"></div>
-    </div>
-  </section>
-
-  <section class="designers" id="designers">
-    <div class="wrap">
-      <div class="sec-head">
-        <div class="eyebrow">Team</div>
-        <h2>你的家，由谁来做</h2>
-        <p>主案设计师负责方案与落地，销售顾问负责前期沟通与量尺预约。</p>
-      </div>
-      <div class="designer-list" id="designerList"></div>
-    </div>
-  </section>
-
-  <section class="services" id="services">
-    <div class="wrap">
-      <div class="sec-head">
-        <div class="eyebrow">Services</div>
-        <h2>我们提供的定制服务</h2>
-        <p>从全屋定制设计到橱柜衣柜落地，也可以只做柜体定制。</p>
-      </div>
-      <div class="services__grid">
-        <article class="service-card" data-service="design">
-          <div class="service-card__media"><div class="ph"><span class="ph__label">服务配图占位</span></div></div>
-          <div class="service-card__body">
-            <h3>全屋定制设计</h3>
-            <p>空间规划、柜体布局、材质色彩、灯光方案、全屋定制深化，一套完整交付。</p>
-            <span class="service-card__link">了解服务 →</span>
-          </div>
-        </article>
-        <article class="service-card" data-service="cabinet">
-          <div class="service-card__media"><div class="ph"><span class="ph__label">服务配图占位</span></div></div>
-          <div class="service-card__body">
-            <h3>橱柜衣柜定制</h3>
-            <p>橱柜、衣柜、餐边柜、榻榻米按墙定制，ENF 级板材，自有工厂交付。</p>
-            <span class="service-card__link">了解服务 →</span>
-          </div>
-        </article>
-        <article class="service-card" data-service="soft">
-          <div class="service-card__media"><div class="ph"><span class="ph__label">服务配图占位</span></div></div>
-          <div class="service-card__body">
-            <h3>软装与落地配套</h3>
-            <p>家具、灯具、窗帘、挂画整体搭配，安装售后闭环，让定制真正住进去。</p>
-            <span class="service-card__link">了解服务 →</span>
-          </div>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <section class="flow" id="flow">
-    <div class="wrap">
-      <div class="sec-head sec-head--center">
-        <div class="eyebrow">Process</div>
-        <h2>六步落地，一个设计师跟到底</h2>
-        <p>从免费量尺到安装验收，节奏清晰、责任到人。</p>
-      </div>
-      <div class="flow__steps">
-        <div class="flow__step is-key"><div class="flow__num">1</div><h3>免费量尺</h3><p>上门测量，记录尺寸</p></div>
-        <div class="flow__step"><div class="flow__num">2</div><h3>方案设计</h3><p>柜体布局 + 风格意向</p></div>
-        <div class="flow__step"><div class="flow__num">3</div><h3>复尺签约</h3><p>确认方案与报价</p></div>
-        <div class="flow__step"><div class="flow__num">4</div><h3>生产配送</h3><p>自有工厂排产</p></div>
-        <div class="flow__step"><div class="flow__num">5</div><h3>安装验收</h3><p>专业团队上门安装</p></div>
-        <div class="flow__step"><div class="flow__num">6</div><h3>售后保障</h3><p>质保期内免费维护</p></div>
-      </div>
-    </div>
-  </section>
-
-  <section class="quotes-strip">
-    <div class="wrap quotes-strip__grid">
-      <blockquote>“设计师把异形墙角利用起来了，收纳直接翻倍，效果图和实景几乎一样。”<cite>天河区 · 89㎡ 三居 · 业主陈女士</cite></blockquote>
-      <blockquote>“从量尺到安装两个月搞定，中间几乎没怎么跑工地。”<cite>番禺区 · 120㎡ 四居 · 业主李先生</cite></blockquote>
-      <blockquote>“小户型最怕压抑，这版柜体深度和配色刚刚好。”<cite>海珠区 · 65㎡ 两居 · 业主王女士</cite></blockquote>
-    </div>
-  </section>
-
-  <section class="insights" id="insights">
-    <div class="wrap">
-      <div class="sec-head">
-        <div class="eyebrow">Journal</div>
-        <h2>设计观点</h2>
-      </div>
-      <div class="insights__grid">
-        <article class="post">
-          <div class="post__media"><div class="ph"><span class="ph__label">配图占位</span></div></div>
-          <div class="post__body">
-            <h3>小户型收纳的 5 个定制思路</h3>
-            <p>柜体到顶、转角利用、榻榻米收纳……小空间也能越住越大。</p>
-            <span class="post__more">阅读更多 →</span>
-          </div>
-        </article>
-        <article class="post">
-          <div class="post__media"><div class="ph"><span class="ph__label">配图占位</span></div></div>
-          <div class="post__body">
-            <h3>为什么效果图好看，实景却翻车？</h3>
-            <p>灯光色温、材质纹理、柜体比例，三个最容易被忽略的还原变量。</p>
-            <span class="post__more">阅读更多 →</span>
-          </div>
-        </article>
-        <article class="post">
-          <div class="post__media"><div class="ph"><span class="ph__label">配图占位</span></div></div>
-          <div class="post__body">
-            <h3>奶油风配色避坑指南</h3>
-            <p>同样的奶白，为什么别人家高级，你家发黄？</p>
-            <span class="post__more">阅读更多 →</span>
-          </div>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <section class="cta" id="quote">
-    <div class="wrap cta__grid">
-      <div>
-        <h2>先量尺，再决定</h2>
-        <p class="cta__sub">免费上门量尺，48 小时内出初步方案。不满意可换设计师，不收取任何费用。</p>
-        <div class="cta__points">
-          <span><i>✓</i> 不推销</span>
-          <span><i>✓</i> 不满意可换设计师</span>
-          <span><i>✓</i> 信息仅用于预约联系</span>
-        </div>
-      </div>
-      <form class="lead-form" novalidate>
-        <div class="lead-form__progress">
-          <span class="is-active">1 项目</span><span>2 偏好</span><span>3 联系</span>
-        </div>
-        <fieldset class="lead-form__step is-active" data-step="1">
-          <legend>先了解一下你的项目</legend>
-          <label>项目类型
-            <select name="project_type" required>
-              <option value="">请选择</option>
-              <option>毛坯全屋定制</option>
-              <option>精装房柜体定制</option>
-              <option>旧房橱柜衣柜翻新</option>
-              <option>仅橱柜 / 衣柜定制</option>
-              <option>软装陈设</option>
-            </select>
-          </label>
-          <label>房屋面积
-            <select name="area" required>
-              <option value="">请选择</option>
-              <option>60㎡以下</option><option>60–90㎡</option>
-              <option>90–120㎡</option><option>120㎡以上</option>
-            </select>
-          </label>
-          <button type="button" class="btn btn--primary" data-next>下一步</button>
-        </fieldset>
-        <fieldset class="lead-form__step" data-step="2">
-          <legend>你更在意什么</legend>
-          <label>最想解决的问题
-            <select name="pain_point">
-              <option>收纳不够</option>
-              <option>动线不合理</option>
-              <option>柜体尺寸不合</option>
-              <option>风格不统一</option>
-              <option>预算控制</option>
-              <option>没想好，想先聊</option>
-            </select>
-          </label>
-          <label>定制预算（可选）
-            <select name="design_budget">
-              <option value="">不透露</option>
-              <option>5–10万</option><option>10–20万</option><option>20万以上</option>
-            </select>
-          </label>
-          <div class="lead-form__actions">
-            <button type="button" class="btn btn--ghost" data-prev>上一步</button>
-            <button type="button" class="btn btn--primary" data-next>下一步</button>
-          </div>
-        </fieldset>
-        <fieldset class="lead-form__step" data-step="3">
-          <legend>留个联系方式，定制设计师会联系你</legend>
-          <label>称呼<input name="name" type="text" required placeholder="怎么称呼你"></label>
-          <label>手机号<input name="phone" type="tel" required pattern="1[3-9]\d{9}" placeholder="11 位手机号"></label>
-          <label>小区 / 城市（可选）<input name="community" type="text" placeholder="如：天河区 XX 小区"></label>
-          <div class="lead-form__actions">
-            <button type="button" class="btn btn--ghost" data-prev>上一步</button>
-            <button type="submit" class="btn btn--primary">提交，预约免费量尺</button>
-          </div>
-          <p class="lead-form__hint">信息仅用于预约联系</p>
-        </fieldset>
-        <div class="lead-form__success" hidden>
-          <h3>已收到，定制设计师会在 24 小时内联系你</h3>
-          <p>先聊 15 分钟，看看是否适合合作。</p>
-          <a class="btn btn--primary" href="#" onclick="return false;">加企业微信</a>
-        </div>
-      </form>
-    </div>
-  </section>
+  <select class="sort-dropdown" id="sortSelect" onchange="sortProducts()">
+    <option value="featured" data-i18n="sort.featured">推荐排序</option>
+    <option value="price-asc" data-i18n="sort.priceAsc">价格：由低到高</option>
+    <option value="price-desc" data-i18n="sort.priceDesc">价格：由高到低</option>
+  </select>
+</div>
+<!-- Products -->
+<section class="product-section">
+  <div class="product-grid" id="productGridContainer"></div>
 </section>
-
-<section class="view detail" id="view-case">
-  <div class="wrap">
-    <div class="breadcrumb">
-      <a href="#" onclick="goHome();return false;">首页</a> /
-      <a href="#" onclick="goHome('#works');return false;">定制作品</a> /
-      <span id="crumbTitle">89㎡ 奶油风三居</span>
-    </div>
-    <div class="detail__head">
-      <h1 id="detailTitle">天河区 · 89㎡ 奶油风三居，三口之家的收纳改造</h1>
-      <div class="chips">
-        <span class="chip chip--brand">89㎡</span>
-        <span class="chip">三居</span>
-        <span class="chip">奶油风</span>
-        <span class="chip">全屋定制</span>
-        <span class="chip chip--accent">主案设计师 · 林工</span>
-      </div>
-      <div class="detail__head-actions">
-        <a href="#detailQuote" class="btn btn--primary" onclick="document.getElementById('detailQuote').scrollIntoView({behavior:'smooth'});return false;">预约同款定制</a>
-        <button class="btn btn--ghost" onclick="return false;">分享作品</button>
+<!-- Projects -->
+<section class="projects-section" id="projects">
+  <div class="section-header fade-up">
+    <h2 data-i18n="projects.title">精选项目案例</h2>
+    <p data-i18n="projects.desc">从五星级酒店到私人别墅，YOULIGE 为全球客户提供高品质的定制家具解决方案。</p>
+  </div>
+  <div class="projects-grid">
+    <div class="project-card fade-up" onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})">
+      <img src="https://images.unsplash.com/photo-1512918728675-ed5a9ecdebfd?q=80&w=1000&auto=format&fit=crop" alt="Luxury Hotel">
+      <div class="project-overlay">
+        <span class="project-tag" data-i18n="projects.tag1">酒店空间</span>
+        <h3 class="project-title" data-i18n="projects.case1">巴厘岛奢华度假酒店</h3>
       </div>
     </div>
-
-    <div class="tour-hero">
-      <div class="ph"><span class="ph__label">作品封面占位 · 建议用最出片的客厅实景</span></div>
-      <div class="tour-hero__overlay">
-        <button class="tour-play" id="startTour" aria-label="开始全景漫游">
-          <div style="text-align:center;line-height:1.1;"><div>◎</div><span>720°</span></div>
-        </button>
-      </div>
-      <div class="tour-hero__info">
-        <span>720° 全景漫游 · 6 个空间节点</span>
-        <span>客厅 / 餐厨 / 主卧 / 次卧 / 收纳 / 阳台</span>
-      </div>
-      <div class="tour-hero__actions">
-        <button class="btn btn--light btn--sm" id="startTour2">开始漫游</button>
-        <button class="btn btn--ghost btn--sm" style="color:#fff;border-color:rgba(255,255,255,.5);" id="playVideo">看视频版</button>
+    <div class="project-card fade-up" style="transition-delay: 0.1s;" onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})">
+      <img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?q=80&w=1000&auto=format&fit=crop" alt="Modern Villa">
+      <div class="project-overlay">
+        <span class="project-tag" data-i18n="projects.tag2">私人住宅</span>
+        <h3 class="project-title" data-i18n="projects.case2">洛杉矶极简主义别墅</h3>
       </div>
     </div>
-  </div>
-
-  <div class="wrap detail__sec">
-    <h2>效果图 vs 实景</h2>
-    <div class="compare">
-      <div class="compare__item">
-        <div class="ph compare__after"><span class="ph__label">实景</span></div>
-        <div class="ph compare__before"><span class="ph__label">效果图</span></div>
-        <span class="compare__label compare__label--before">效果图</span>
-        <span class="compare__label compare__label--after">实景</span>
-        <div class="compare__divider"></div>
-        <div class="compare__handle">↔</div>
-        <input type="range" min="0" max="100" value="50" class="compare__range" aria-label="拖动对比效果图与实景">
+    <div class="project-card fade-up" style="transition-delay: 0.2s;" onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})">
+      <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?q=80&w=1000&auto=format&fit=crop" alt="Office Space">
+      <div class="project-overlay">
+        <span class="project-tag" data-i18n="projects.tag3">商业办公</span>
+        <h3 class="project-title" data-i18n="projects.case3">伦敦金融城总部大楼</h3>
       </div>
-      <div class="compare__item">
-        <div class="ph compare__after"><span class="ph__label">实景</span></div>
-        <div class="ph compare__before"><span class="ph__label">效果图</span></div>
-        <span class="compare__label compare__label--before">效果图</span>
-        <span class="compare__label compare__label--after">实景</span>
-        <div class="compare__divider"></div>
-        <div class="compare__handle">↔</div>
-        <input type="range" min="0" max="100" value="50" class="compare__range" aria-label="拖动对比效果图与实景">
-      </div>
-    </div>
-  </div>
-
-  <div class="wrap detail__sec">
-    <h2>空间图集</h2>
-    <div class="gallery">
-      <div class="gallery__item"><div class="ph"><span class="ph__label">客厅</span></div><span>客厅 · 整墙收纳</span></div>
-      <div class="gallery__item"><div class="ph"><span class="ph__label">餐厨</span></div><span>餐厨 · 岛台 + 高柜</span></div>
-      <div class="gallery__item"><div class="ph"><span class="ph__label">主卧</span></div><span>主卧 · 到顶衣柜</span></div>
-      <div class="gallery__item"><div class="ph"><span class="ph__label">次卧</span></div><span>次卧 · 书桌一体</span></div>
-      <div class="gallery__item"><div class="ph"><span class="ph__label">玄关</span></div><span>玄关 · 转角收纳</span></div>
-      <div class="gallery__item"><div class="ph"><span class="ph__label">阳台</span></div><span>阳台 · 洗衣收纳</span></div>
-    </div>
-  </div>
-
-  <div class="wrap detail__sec">
-    <h2>设计说明</h2>
-    <div class="split">
-      <div class="story">
-        <h3>设计理念</h3>
-        <p>用低饱和奶油色系打底，让光线成为空间主角；收纳全部藏进墙体，视觉上做减法。</p>
-        <h3>改造难点</h3>
-        <p>异形墙角、玄关狭长、餐厨动线交叉，三个问题需要一并解决。</p>
-        <h3>落地还原</h3>
-        <p>效果图与实景对照，柜体颜色、灯光色温、软装选品均按方案落地，还原度约 95%。</p>
-      </div>
-      <div class="plan-box">
-        <div class="ph"><span class="ph__label">户型图占位</span></div>
-        <h4>改造后平面示意</h4>
-        <p>柜体与收纳位置已在图中标注，可点击查看大图。</p>
-      </div>
-    </div>
-  </div>
-
-  <div class="wrap detail__sec">
-    <h2>材料与选品清单</h2>
-    <table class="spec">
-      <thead><tr><th>空间</th><th>项目</th><th>材料 / 选品</th><th>品牌 / 来源</th></tr></thead>
-      <tbody>
-        <tr><td>全屋</td><td>柜体板材</td><td>ENF 级多层实木</td><td>自有工厂</td></tr>
-        <tr><td>客厅</td><td>沙发</td><td>亚麻布艺 · 米白</td><td>设计选品</td></tr>
-        <tr><td>餐厨</td><td>岛台台面</td><td>岩板 · 暖白</td><td>设计选品</td></tr>
-        <tr><td>主卧</td><td>窗帘</td><td>棉麻 · 燕麦色</td><td>设计选品</td></tr>
-        <tr><td>全屋</td><td>灯光</td><td>3000K 暖光 · 无主灯</td><td>设计选品</td></tr>
-      </tbody>
-    </table>
-  </div>
-
-  <div class="wrap detail__sec">
-    <h2>施工与安装过程</h2>
-    <div class="gallery">
-      <div class="gallery__item"><div class="ph"><span class="ph__label">现场</span></div><span>开工交底</span></div>
-      <div class="gallery__item"><div class="ph"><span class="ph__label">现场</span></div><span>柜体安装</span></div>
-      <div class="gallery__item"><div class="ph"><span class="ph__label">现场</span></div><span>软装摆场</span></div>
-    </div>
-  </div>
-
-  <div class="wrap detail__sec">
-    <h2>主案设计师</h2>
-    <div class="designer-strip">
-      <div class="designer-strip__avatar">林</div>
-      <div>
-        <h3>林工 · 主案设计师</h3>
-        <p>10 年私宅定制设计经验，擅长奶油风、现代极简。主张“先解决生活问题，再谈风格”。</p>
-      </div>
-    </div>
-  </div>
-
-  <div class="wrap detail__sec">
-    <h2>业主怎么说</h2>
-    <div class="t-card" style="max-width:720px; border:1px solid var(--border); border-radius:10px; background:var(--surface);">
-      <div class="t-card__body" style="padding:22px 24px;">
-        <p class="t-card__quote" style="font-family:var(--font-serif); font-size:16px; line-height:1.7; margin:0 0 12px;">“设计师把异形墙角利用起来了，收纳直接翻倍。效果图和实景几乎一样，这点最难得。”</p>
-        <div class="t-card__who" style="font-size:12.5px; color:var(--text-muted);">天河区 · 89㎡ 三居 · 业主陈女士</div>
-      </div>
-    </div>
-  </div>
-
-  <div class="cta" id="detailQuote">
-    <div class="wrap cta__grid">
-      <div>
-        <h2>喜欢这个家的定制逻辑？</h2>
-        <p class="cta__sub">预约免费量尺，主案设计师会带着这个案例的完整柜体方案和你聊。</p>
-        <div class="cta__points">
-          <span><i>✓</i> 同款案例：89㎡ 奶油风三居</span>
-          <span><i>✓</i> 免费上门量尺</span>
-        </div>
-      </div>
-      <form class="lead-form" data-preset="同款案例：89㎡奶油风三居" novalidate>
-        <div class="lead-form__progress">
-          <span class="is-active">1 项目</span><span>2 偏好</span><span>3 联系</span>
-        </div>
-        <fieldset class="lead-form__step is-active" data-step="1">
-          <legend>先了解一下你的项目</legend>
-          <label>项目类型
-            <select name="project_type" required>
-              <option value="">请选择</option>
-              <option>毛坯全屋定制</option>
-              <option>精装房柜体定制</option>
-              <option>旧房橱柜衣柜翻新</option>
-              <option>仅橱柜 / 衣柜定制</option>
-              <option>软装陈设</option>
-            </select>
-          </label>
-          <label>房屋面积
-            <select name="area" required>
-              <option value="">请选择</option>
-              <option>60㎡以下</option><option>60–90㎡</option>
-              <option>90–120㎡</option><option>120㎡以上</option>
-            </select>
-          </label>
-          <button type="button" class="btn btn--primary" data-next>下一步</button>
-        </fieldset>
-        <fieldset class="lead-form__step" data-step="2">
-          <legend>你更在意什么</legend>
-          <label>最想解决的问题
-            <select name="pain_point">
-              <option>收纳不够</option>
-              <option>动线不合理</option>
-              <option>柜体尺寸不合</option>
-              <option>风格不统一</option>
-              <option>预算控制</option>
-              <option>没想好，想先聊</option>
-            </select>
-          </label>
-          <label>定制预算（可选）
-            <select name="design_budget">
-              <option value="">不透露</option>
-              <option>5–10万</option><option>10–20万</option><option>20万以上</option>
-            </select>
-          </label>
-          <div class="lead-form__actions">
-            <button type="button" class="btn btn--ghost" data-prev>上一步</button>
-            <button type="button" class="btn btn--primary" data-next>下一步</button>
-          </div>
-        </fieldset>
-        <fieldset class="lead-form__step" data-step="3">
-          <legend>留个联系方式，定制设计师会联系你</legend>
-          <label>称呼<input name="name" type="text" required placeholder="怎么称呼你"></label>
-          <label>手机号<input name="phone" type="tel" required pattern="1[3-9]\d{9}" placeholder="11 位手机号"></label>
-          <label>小区 / 城市（可选）<input name="community" type="text" placeholder="如：天河区 XX 小区"></label>
-          <div class="lead-form__actions">
-            <button type="button" class="btn btn--ghost" data-prev>上一步</button>
-            <button type="submit" class="btn btn--primary">提交，预约免费量尺</button>
-          </div>
-          <p class="lead-form__hint">信息仅用于预约联系</p>
-        </fieldset>
-        <div class="lead-form__success" hidden>
-          <h3>已收到，定制设计师会在 24 小时内联系你</h3>
-          <p>先聊 15 分钟，看看是否适合合作。</p>
-          <a class="btn btn--primary" href="#" onclick="return false;">加企业微信</a>
-        </div>
-      </form>
-    </div>
-  </div>
-
-  <div class="wrap detail__sec">
-    <h2>你可能还喜欢</h2>
-    <div class="related" id="relatedGrid"></div>
-  </div>
-</section>
-
-<section class="view detail" id="view-service">
-  <div class="wrap">
-    <div class="breadcrumb">
-      <a href="#" onclick="goHome();return false;">首页</a> /
-      <a href="#" onclick="goHome('#services');return false;">定制服务</a> /
-      <span id="serviceCrumb">全屋定制设计</span>
-    </div>
-
-    <div class="service-detail">
-      <div class="sd-gallery">
-        <div class="sd-main">
-          <div class="ph" id="sdMain"><span class="ph__label" id="sdMainLabel">服务主图占位</span></div>
-        </div>
-        <div class="sd-thumbs" id="sdThumbs">
-          <button class="sd-thumb is-active" data-label="主图"><div class="ph"></div></button>
-          <button class="sd-thumb" data-label="方案图纸"><div class="ph"></div></button>
-          <button class="sd-thumb" data-label="落地实景"><div class="ph"></div></button>
-          <button class="sd-thumb" data-label="细节"><div class="ph"></div></button>
-        </div>
-      </div>
-
-      <div class="sd-info">
-        <h1 id="sdTitle">全屋定制设计</h1>
-        <p class="sd-sub" id="sdSub">空间规划、柜体布局、材质色彩、灯光方案、全屋定制深化，一套完整交付。</p>
-        <div class="chips" style="margin-bottom:20px;">
-          <span class="chip chip--brand">主案设计师负责</span>
-          <span class="chip">橱柜衣柜全屋定制</span>
-          <span class="chip">落地还原度优先</span>
-        </div>
-
-        <div class="sd-price">
-          <span class="sd-price__label">设计费参考</span>
-          <strong id="sdPrice">¥100–200 / ㎡ 起</strong>
-          <span class="sd-price__note">按项目面积与复杂度沟通，最终以设计合同为准</span>
-        </div>
-
-        <div class="sd-option">
-          <h4>服务包含（可多选）</h4>
-          <div class="sd-option__list" data-option="scope">
-            <button class="opt is-active" data-value="平面布局">平面布局</button>
-            <button class="opt is-active" data-value="柜体深化">柜体深化</button>
-            <button class="opt is-active" data-value="效果图">效果图</button>
-            <button class="opt" data-value="施工图">施工图</button>
-            <button class="opt" data-value="材质清单">材质清单</button>
-            <button class="opt" data-value="安装指导">安装指导</button>
-          </div>
-        </div>
-
-        <div class="sd-summary" id="sdSummary">已选：平面布局 · 柜体深化 · 效果图</div>
-
-        <div class="sd-actions">
-          <a href="#sdQuote" class="btn btn--primary" onclick="document.getElementById('sdQuote').scrollIntoView({behavior:'smooth'});return false;">预约免费量尺</a>
-          <button class="btn btn--ghost" onclick="alert('已记录你的服务范围，量尺时设计师会按这份清单和你沟通。')">保存服务清单</button>
-        </div>
-        <p class="sd-hint">免费上门量尺，不满意可换设计师。</p>
-      </div>
-    </div>
-  </div>
-
-  <div class="wrap detail__sec">
-    <h2>服务参数</h2>
-    <table class="spec">
-      <thead><tr><th>项目</th><th>说明</th></tr></thead>
-      <tbody>
-        <tr><td>服务周期</td><td>设计 2–4 周，生产安装 25–35 天</td></tr>
-        <tr><td>交付物</td><td>平面布局、柜体深化图、效果图、材质清单</td></tr>
-        <tr><td>修改次数</td><td>平面方案 2 次内不限，效果图 2 轮</td></tr>
-        <tr><td>安装配合</td><td>交底、节点验收、现场问题处理</td></tr>
-        <tr><td>合作模式</td><td>全屋定制 / 橱柜衣柜定制 / 软装配套</td></tr>
-      </tbody>
-    </table>
-  </div>
-
-  <div class="wrap detail__sec">
-    <h2>相关作品</h2>
-    <div class="related" id="sdCases"></div>
-  </div>
-
-  <div class="cta" id="sdQuote">
-    <div class="wrap cta__grid">
-      <div>
-        <h2>想聊聊你的定制项目？</h2>
-        <p class="cta__sub">主案设计师会先了解户型、生活习惯和预算，再判断是否适合合作。</p>
-        <div class="cta__points">
-          <span><i>✓</i> 免费上门量尺</span>
-          <span><i>✓</i> 不满意可换设计师</span>
-        </div>
-      </div>
-      <form class="lead-form" data-preset="服务咨询：全屋定制设计" novalidate>
-        <div class="lead-form__progress">
-          <span class="is-active">1 项目</span><span>2 偏好</span><span>3 联系</span>
-        </div>
-        <fieldset class="lead-form__step is-active" data-step="1">
-          <legend>先了解一下你的项目</legend>
-          <label>项目类型
-            <select name="project_type" required>
-              <option value="">请选择</option>
-              <option>毛坯全屋定制</option>
-              <option>精装房柜体定制</option>
-              <option>旧房橱柜衣柜翻新</option>
-              <option>仅橱柜 / 衣柜定制</option>
-              <option>软装陈设</option>
-            </select>
-          </label>
-          <label>房屋面积
-            <select name="area" required>
-              <option value="">请选择</option>
-              <option>60㎡以下</option><option>60–90㎡</option>
-              <option>90–120㎡</option><option>120㎡以上</option>
-            </select>
-          </label>
-          <button type="button" class="btn btn--primary" data-next>下一步</button>
-        </fieldset>
-        <fieldset class="lead-form__step" data-step="2">
-          <legend>你更在意什么</legend>
-          <label>最想解决的问题
-            <select name="pain_point">
-              <option>收纳不够</option>
-              <option>动线不合理</option>
-              <option>柜体尺寸不合</option>
-              <option>风格不统一</option>
-              <option>预算控制</option>
-              <option>没想好，想先聊</option>
-            </select>
-          </label>
-          <label>定制预算（可选）
-            <select name="design_budget">
-              <option value="">不透露</option>
-              <option>5–10万</option><option>10–20万</option><option>20万以上</option>
-            </select>
-          </label>
-          <div class="lead-form__actions">
-            <button type="button" class="btn btn--ghost" data-prev>上一步</button>
-            <button type="button" class="btn btn--primary" data-next>下一步</button>
-          </div>
-        </fieldset>
-        <fieldset class="lead-form__step" data-step="3">
-          <legend>留个联系方式，定制设计师会联系你</legend>
-          <label>称呼<input name="name" type="text" required placeholder="怎么称呼你"></label>
-          <label>手机号<input name="phone" type="tel" required pattern="1[3-9]\d{9}" placeholder="11 位手机号"></label>
-          <label>小区 / 城市（可选）<input name="community" type="text" placeholder="如：天河区 XX 小区"></label>
-          <div class="lead-form__actions">
-            <button type="button" class="btn btn--ghost" data-prev>上一步</button>
-            <button type="submit" class="btn btn--primary">提交，预约免费量尺</button>
-          </div>
-          <p class="lead-form__hint">信息仅用于预约联系</p>
-        </fieldset>
-        <div class="lead-form__success" hidden>
-          <h3>已收到，定制设计师会在 24 小时内联系你</h3>
-          <p>先聊 15 分钟，看看是否适合合作。</p>
-          <a class="btn btn--primary" href="#" onclick="return false;">加企业微信</a>
-        </div>
-      </form>
     </div>
   </div>
 </section>
-</main>
+<!-- Process -->
+<section class="process-section" id="process">
+  <div class="process-container">
+    <div class="section-header fade-up">
+      <h2 data-i18n="process.title">我们的合作流程</h2>
+      <p data-i18n="process.desc">透明、高效、专业的 B2B 定制服务流程，从图纸到交付，全程为您保驾护航。</p>
+    </div>
+    <div class="process-grid">
+      <div class="process-step fade-up">
+        <div class="step-num">01</div>
+        <h4 class="step-title" data-i18n="process.step1Title">需求沟通</h4>
+        <p class="step-desc" data-i18n="process.step1Desc">提交您的户型图、CAD 文件或设计概念，我们的专业团队将进行初步评估。</p>
+      </div>
+      <div class="process-step fade-up" style="transition-delay: 0.1s;">
+        <div class="step-num">02</div>
+        <h4 class="step-title" data-i18n="process.step2Title">方案与报价</h4>
+        <p class="step-desc" data-i18n="process.step2Desc">48小时内出具深化图纸，并提供包含 CIF/DDP 等条款的精准报价单。</p>
+      </div>
+      <div class="process-step fade-up" style="transition-delay: 0.2s;">
+        <div class="step-num">03</div>
+        <h4 class="step-title" data-i18n="process.step3Title">打样与生产</h4>
+        <p class="step-desc" data-i18n="process.step3Desc">确认面料与材质后进行打样，样品通过后开启大批量标准化生产与质检。</p>
+      </div>
+      <div class="process-step fade-up" style="transition-delay: 0.3s;">
+        <div class="step-num">04</div>
+        <h4 class="step-title" data-i18n="process.step4Title">全球物流</h4>
+        <p class="step-desc" data-i18n="process.step4Desc">提供门到门 (DDP) 或港口交货 (CIF) 服务，专业包装确保货物安全送达。</p>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- Contact -->
+<section class="contact-section" id="contact">
+  <div class="contact-container">
+    <div class="form-side fade-up">
+      <span class="section-tag" data-i18n="contact.tag">询盘 / INQUIRY</span>
+      <h2 data-i18n="contact.title">发送您的户型图<br>48 小时获取报价</h2>
+      <p data-i18n="contact.desc">附上户型图、CAD 文件或手绘草图，团队将回复深化图纸及 CIF/DDP 报价。</p>
 
+      <form class="inquiry-form" id="inquiryForm" onsubmit="submitForm(event)">
+        <div class="form-row">
+          <div class="form-group">
+            <label data-i18n="form.name">姓名</label>
+            <input type="text" class="form-control" placeholder="John Smith" required>
+          </div>
+          <div class="form-group">
+            <label data-i18n="form.email">邮箱</label>
+            <input type="email" class="form-control" placeholder="john@company.com" required>
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label data-i18n="form.country">国家/港口</label>
+            <input type="text" class="form-control" placeholder="US / Los Angeles">
+          </div>
+          <div class="form-group">
+            <label data-i18n="form.type">项目类型</label>
+            <select class="form-control">
+              <option value="" disabled selected data-i18n="form.typePlaceholder">请选择</option>
+              <option value="hotel" data-i18n="form.typeHotel">酒店项目</option>
+              <option value="restaurant" data-i18n="form.typeRestaurant">餐饮项目</option>
+              <option value="residential" data-i18n="form.typeResidential">住宅/别墅</option>
+            </select>
+          </div>
+        </div>
+        <div class="form-group">
+          <label data-i18n="form.attachment">附件 (户型图/CAD)</label>
+          <!-- 真实上传组件 -->
+          <div class="upload-box" id="uploadBox" onclick="document.getElementById('fileInput').click()">
+            <input type="file" id="fileInput" onchange="handleFileSelect(event)">
+            <p id="uploadText"><span data-i18n="form.uploadText">点击或拖拽文件到此处上传</span> <span data-i18n="form.browse">浏览文件</span></p>
+          </div>
+        </div>
+        <div class="form-group">
+          <label data-i18n="form.message">留言</label>
+          <textarea class="form-control" placeholder="请简述您的项目 —— 面积、风格、目标时间..." data-i18n-placeholder="form.messagePlaceholder"></textarea>
+        </div>
+        <button type="submit" class="btn-submit" data-i18n="form.submit">发送询盘</button>
+      </form>
+    </div>
+    <div class="info-side fade-up">
+      <h3 data-i18n="info.title">直接联系</h3>
+      <ul class="contact-list">
+        <li>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+          sining853@gmail.com
+        </li>
+        <li>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+          <span data-i18n="info.address">中国佛山市顺德区马滘大道与禅西大道交叉口东80米</span>
+        </li>
+        <li>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+          <span data-i18n="info.hours">周一至周六 · 08:00 - 18:00 (GMT+8)</span>
+        </li>
+      </ul>
+      <div class="trade-terms">
+        <span data-i18n="info.terms">支持的贸易条款</span>
+        <div class="term-tags">
+          <div class="term-tag">CIF</div>
+          <div class="term-tag">DDP</div>
+          <div class="term-tag">FOB</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- Modal -->
+<div class="modal-overlay" id="productModal">
+  <div class="modal-content">
+    <button class="close-modal" onclick="closeModal()" aria-label="关闭">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><line x1="6" y1="6" x2="18" y2="18"/><line x1="18" y1="6" x2="6" y2="18"/></svg>
+    </button>
+
+    <div class="modal-img-col">
+      <div class="main-img-box"><img id="mMainImg" alt="Product"></div>
+      <div class="thumbnail-list" id="mThumbnails"></div>
+    </div>
+
+    <div class="modal-info-col">
+      <div class="modal-brand" data-i18n="modal.brand">YOULIGE COLLECTION</div>
+      <h1 class="modal-title" id="mTitle"></h1>
+      <div class="modal-rating">
+        <div class="stars">★★★★★</div>
+        <span id="mReviews" style="color: var(--text-light);">4.8 out of 5</span>
+      </div>
+      <div class="modal-price-box">
+        <span class="price" id="mPrice">$299.00</span>
+        <span class="original" id="mOrigPrice" style="display:none;">$350.00</span>
+      </div>
+
+      <div class="divider"></div>
+      <h3 style="font-size: 13px; font-weight: 600; letter-spacing: 1px; margin-bottom: 16px; text-transform: uppercase;" data-i18n="modal.details">匠心细节</h3>
+      <ul class="feature-bullets" id="mFeatures"></ul>
+
+      <!-- 办公桌专用：型号/尺寸选择器 -->
+      <div id="specContainer" class="dimension-box" style="display:none; margin-top: 20px;">
+        <h4 data-i18n="modal.deskSpec">选择型号 / 尺寸</h4>
+        <p style="font-size: 12px; color: #888; margin-bottom: 12px;" data-i18n="modal.deskSpecDesc">支持多种尺寸定制，满足不同会议与办公需求。</p>
+        <select class="buy-qty" id="mSpecSelect" onchange="updateModalPrice()" style="margin-bottom: 0;"></select>
+      </div>
+
+      <div class="dimension-box">
+        <h4 data-i18n="modal.dimensions">尺寸与设计</h4>
+        <p style="font-size: 12px; color: #888; margin-bottom: 12px;" data-i18n="modal.dimDesc">为现代生活完美定制比例。</p>
+        <div class="dimension-placeholder">
+          <span class="dimension-text" id="mSpecInfo" style="display:none;"></span>
+          <div class="dimension-side"></div>
+        </div>
+      </div>
+      <div class="compare-box">
+        <div class="compare-item ours">
+          <h5 data-i18n="modal.ours">我们的产品</h5>
+          <ul>
+            <li data-i18n="modal.ours1">优质实木框架</li>
+            <li data-i18n="modal.ours2">人体工学支撑</li>
+            <li data-i18n="modal.ours3">防污面料</li>
+          </ul>
+        </div>
+        <div class="compare-item">
+          <h5 data-i18n="modal.others">其他产品</h5>
+          <ul>
+            <li data-i18n="modal.others1">廉价刨花板</li>
+            <li data-i18n="modal.others2">僵硬靠背</li>
+            <li data-i18n="modal.others3">面料易起球</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="modal-buy-col">
+      <div class="buy-price" id="buyPrice">$299.00</div>
+      <div class="buy-delivery"><span data-i18n="modal.delivery">全球免费送货。预计送达：</span> <b id="mDeliveryDate">Nov 15 - 20</b>.</div>
+      <div class="buy-stock" data-i18n="modal.inStock">现货，准备发货</div>
+      <select class="buy-qty" id="buyQty">
+        <option value="1" data-i18n="modal.qty">数量: 1</option>
+        <option value="10">数量: 10</option>
+        <option value="50">数量: 50</option>
+      </select>
+      <div class="buy-actions">
+        <button class="btn-black" onclick="addToCartFromModal()" data-i18n="modal.addToCart">加入购物车</button>
+        <button class="btn-outline" onclick="showToast(i18n[currentLang]['modal.buyNow'])" data-i18n="modal.buyNow">立即购买</button>
+      </div>
+    </div>
+  </div>
+</div>
+<!-- Cart -->
+<div class="cart-drawer-overlay" id="cartOverlay" onclick="toggleCart()"></div>
+<div class="cart-drawer" id="cartDrawer">
+  <div style="padding: 24px; border-bottom: 1px solid #eee; display: flex; justify-content: space-between; align-items: center;">
+    <h2 style="font-family: var(--font-serif); font-size: 20px;" data-i18n="cart.title">购物车</h2>
+    <button onclick="toggleCart()" aria-label="关闭">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><line x1="6" y1="6" x2="18" y2="18"/><line x1="18" y1="6" x2="6" y2="18"/></svg>
+    </button>
+  </div>
+  <div id="cartItems" style="flex:1; padding: 24px; overflow-y:auto;"></div>
+  <div style="padding: 24px; border-top: 1px solid #eee;" id="cartFooter">
+     <div style="display: flex; justify-content: space-between; font-size: 18px; font-weight: 500; margin-bottom: 20px;">
+       <span data-i18n="cart.subtotal">小计</span><span id="cartTotal">$0.00</span>
+     </div>
+     <button class="btn-black" onclick="showToast('Redirecting to Checkout...')" data-i18n="cart.checkout">去结算</button>
+  </div>
+</div>
+<!-- 成功 Toast 提示 -->
+<div class="toast" id="toast">
+  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg>
+  <span id="toastMsg">操作成功！</span>
+</div>
+<!-- 返回顶部 -->
+<div class="back-to-top" id="backToTop" onclick="window.scrollTo({top:0, behavior:'smooth'})">
+  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+</div>
+<!-- Footer -->
 <footer class="footer">
-  <div class="wrap">
-    <div class="footer__grid">
-      <div>
-        <div class="logo" style="margin-bottom:16px;" onclick="goHome();return false;">
-          <svg class="logo__mark" viewBox="0 0 34 34" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-            <rect x="6" y="6" width="22" height="22" rx="2" stroke="#8B6B4F" stroke-width="1.8"/>
-            <line x1="17" y1="6" x2="17" y2="28" stroke="#C97B5A" stroke-width="1.8"/>
-            <circle cx="24" cy="12" r="1.6" fill="#8B6B4F"/>
-          </svg>
-          <span class="logo__text">
-            <span class="logo__en">AOKA</span>
-            <span class="logo__cn">奥卡全屋定制</span>
-          </span>
-        </div>
-        <p>专注橱柜衣柜与全屋定制设计，主案设计师全程负责，落地还原度优先。从量尺到安装，一套方案落地。</p>
-        <div class="footer__meaning">
-          <strong>奥卡 / AOKA</strong>：“奥”是深入生活的设计，“卡”是精准卡位每一寸空间。奥卡做的是橱柜、衣柜与全屋定制，让家真正合身。
-        </div>
-      </div>
-      <div>
-        <h4>快速链接</h4>
-        <ul>
-          <li><a href="#works" onclick="goHome('#works');return false;">定制作品</a></li>
-          <li><a href="#designers" onclick="goHome('#designers');return false;">设计团队</a></li>
-          <li><a href="#services" onclick="goHome('#services');return false;">定制服务</a></li>
-          <li><a href="#flow" onclick="goHome('#flow');return false;">服务流程</a></li>
-          <li><a href="#insights" onclick="goHome('#insights');return false;">设计观点</a></li>
-        </ul>
-      </div>
-      <div>
-        <h4>服务城市</h4>
-        <ul><li>广州 · 佛山</li><li>深圳 · 东莞</li><li>珠海 · 中山</li></ul>
-      </div>
-      <div>
-        <h4>联系我们</h4>
-        <ul>
-          <li>电话：400-000-0000</li>
-          <li>微信：aoka-dingzhi</li>
-          <li>地址：广州市天河区 XX 路 88 号</li>
-        </ul>
-      </div>
-    </div>
-    <div class="footer__bottom">
-      <span>© 2026 奥卡橱柜衣柜全屋定制设计 AOKA · 保留所有权利</span>
-      <span>粤ICP备00000000号 · 隐私政策</span>
-    </div>
-  </div>
+  <div class="footer-logo">YOULIGE</div>
+  <div data-i18n="footer.copyright">© 2025 YOULIGE 版权所有。</div>
 </footer>
-
-<div class="float">
-  <div class="float__panel" id="floatPanel">
-    <h4>加微信，发户型图</h4>
-    <p>定制设计师 1 对 1 出初步方案</p>
-    <div class="qr"></div>
-    <p style="margin:0;">微信：aoka-dingzhi</p>
-  </div>
-  <button class="float__btn" id="floatBtn" aria-label="咨询">💬</button>
-</div>
-<div class="mobile-bar">
-  <a href="tel:4000000000" class="btn btn--ghost">电话咨询</a>
-  <a href="#quote" class="btn btn--primary" onclick="goHome('#quote');return false;">预约免费量尺</a>
-</div>
-
-<div class="modal" id="tourModal" role="dialog" aria-modal="true" aria-label="720 度全景漫游">
-  <div class="modal__bar">
-    <h3>720° 全景漫游 · 89㎡ 奶油风三居</h3>
-    <button class="modal__close" id="closeTour" aria-label="关闭">✕</button>
-  </div>
-  <div id="pano">
-    <div class="modal__fallback" id="panoFallback">
-      <div>
-        <p>全景加载失败或当前网络不支持。</p>
-        <p>可以先查看空间图集，或直接预约免费量尺。</p>
-        <a href="#detailQuote" class="btn btn--primary btn--sm" onclick="closeTour();return false;">预约免费量尺</a>
-      </div>
-    </div>
-    <div class="modal__hint" id="panoHint">拖动查看 · 点击热点切换空间</div>
-  </div>
-  <div class="modal__rooms" id="roomBar"></div>
-</div>
-
-<script src="https://cdn.jsdelivr.net/npm/pannellum@2.5.7/build/pannellum.js"></script>
 <script>
-const CASES = [
-  {cat:'whole',   title:'天河区 · 89㎡ 奶油风三居',        meta:'全屋定制 / 软装 / 安装',     tag:'89㎡ · 奶油风三居',   designer:'林工'},
-  {cat:'living',  title:'番禺区 · 120㎡ 现代极简四居',      meta:'全屋定制 / 客厅 / 餐厨',     tag:'120㎡ · 现代极简',    designer:'林工'},
-  {cat:'soft',    title:'海珠区 · 65㎡ 小户型软装改造',     meta:'软装陈设 / 收纳规划',        tag:'65㎡ · 原木风两居',   designer:'林工'},
-  {cat:'bedroom', title:'越秀区 · 95㎡ 主卧套间改造',       meta:'全屋定制 / 卧室 / 衣帽间',   tag:'95㎡ · 奶油风三居',   designer:'林工'},
-  {cat:'kitchen', title:'荔湾区 · 110㎡ 餐厨一体化',        meta:'全屋定制 / 餐厨 / 客厅',     tag:'110㎡ · 新中式三居',  designer:'林工'},
-  {cat:'whole',   title:'白云区 · 140㎡ 轻奢大平层',        meta:'全屋定制 / 软装 / 安装',     tag:'140㎡ · 轻奢四居',    designer:'林工'},
-  {cat:'soft',    title:'黄埔区 · 78㎡ 精装房软装陈设',     meta:'软装陈设 / 灯光方案',        tag:'78㎡ · 现代极简两居', designer:'林工'},
-  {cat:'living',  title:'南沙区 · 105㎡ 客厅空间改造',      meta:'全屋定制 / 客厅',            tag:'105㎡ · 奶油风三居',  designer:'林工'}
-];
+document.addEventListener('DOMContentLoaded', function() {
 
-const DESIGNERS = [
-  {name:'林工', char:'林', title:'主案设计师', years:10, style:'奶油风 / 现代极简', bio:'10 年私宅定制设计经验。主张先解决生活问题，再谈风格；擅长奶油风与现代极简。'},
-  {name:'王工', char:'王', title:'销售顾问', years:6, style:'需求沟通 / 量尺预约', bio:'负责前期需求沟通、量尺预约与方案对接，帮你把想法整理成可执行的设计任务书。'}
-];
+  const i18n = {
+    zh: {
+      "nav.products": "产品中心", "nav.projects": "项目案例", "nav.process": "合作流程", "nav.contact": "联系我们", "nav.quote": "获取报价",
+      "hero.subtitle": "高级定制制造", "hero.title": "为现代空间铸就经典设计", "hero.desc": "探索我们精心挑选的高端座椅与办公家具系列。采用卓越材料制成，适用于全球住宅和商业空间。", "hero.btn": "探索高定系列",
 
-const SERVICES = {
-  design: {name:'全屋定制设计', sub:'空间规划、柜体布局、材质色彩、灯光方案、全屋定制深化，一套完整交付。', price:'¥100–200 / ㎡ 起', crumb:'全屋定制设计'},
-  cabinet:{name:'橱柜衣柜定制', sub:'橱柜、衣柜、餐边柜、榻榻米按墙定制，ENF 级板材，自有工厂交付。', price:'按延米 / 投影面积报价', crumb:'橱柜衣柜定制'},
-  soft:   {name:'软装与落地配套', sub:'家具、灯具、窗帘、挂画整体搭配，安装售后闭环，让定制真正住进去。', price:'按项目沟通', crumb:'软装与落地配套'}
-};
+      "projects.title": "精选项目案例", "projects.desc": "从五星级酒店到私人别墅，YOULIGE 为全球客户提供高品质的定制家具解决方案。",
+      "projects.tag1": "酒店空间", "projects.case1": "巴厘岛奢华度假酒店",
+      "projects.tag2": "私人住宅", "projects.case2": "洛杉矶极简主义别墅",
+      "projects.tag3": "商业办公", "projects.case3": "伦敦金融城总部大楼",
+      "process.title": "我们的合作流程", "process.desc": "透明、高效、专业的 B2B 定制服务流程，从图纸到交付，全程为您保驾护航。",
+      "process.step1Title": "需求沟通", "process.step1Desc": "提交您的户型图、CAD 文件或设计概念，我们的专业团队将进行初步评估。",
+      "process.step2Title": "方案与报价", "process.step2Desc": "48小时内出具深化图纸，并提供包含 CIF/DDP 等条款的精准报价单。",
+      "process.step3Title": "打样与生产", "process.step3Desc": "确认面料与材质后进行打样，样品通过后开启大批量标准化生产与质检。",
+      "process.step4Title": "全球物流", "process.step4Desc": "提供门到门 (DDP) 或港口交货 (CIF) 服务，专业包装确保货物安全送达。",
+      "filter.all": "全部产品", "filter.desk": "办公桌系列", "filter.dining": "餐椅", "filter.lounge": "休闲椅", "filter.office": "办公椅",
+      "sort.featured": "推荐排序", "sort.priceAsc": "价格：由低到高", "sort.priceDesc": "价格：由高到低",
+      "contact.tag": "询盘 / INQUIRY", "contact.title": "发送您的户型图<br>48 小时获取报价", "contact.desc": "附上户型图、CAD 文件或手绘草图，团队将回复深化图纸及 CIF/DDP 报价。",
+      "form.name": "姓名", "form.email": "邮箱", "form.country": "国家/港口", "form.type": "项目类型", "form.typePlaceholder": "请选择", "form.typeHotel": "酒店项目", "form.typeRestaurant": "餐饮项目", "form.typeResidential": "住宅/别墅",
+      "form.attachment": "附件 (户型图/CAD)", "form.uploadText": "点击或拖拽文件到此处上传", "form.browse": "浏览文件", "form.message": "留言", "form.messagePlaceholder": "请简述您的项目 —— 面积、风格、目标时间...", "form.submit": "发送询盘",
+      "info.title": "直接联系", "info.address": "中国佛山市顺德区马滘大道与禅西大道交叉口东80米", "info.hours": "周一至周六 · 08:00 - 18:00 (GMT+8)", "info.terms": "支持的贸易条款",
+      "modal.brand": "YOULIGE 高定系列", "modal.details": "匠心细节", "modal.dimensions": "尺寸与设计", "modal.dimDesc": "为现代生活完美定制比例。", "modal.deskSpec": "选择型号 / 尺寸", "modal.deskSpecDesc": "支持多种尺寸定制，满足不同会议与办公需求。", "modal.ours": "我们的产品", "modal.others": "其他产品", "modal.ours1": "优质实木框架", "modal.ours2": "人体工学支撑", "modal.ours3": "防污面料", "modal.others1": "廉价刨花板", "modal.others2": "僵硬靠背", "modal.others3": "面料易起球", "modal.delivery": "全球免费送货。预计送达：", "modal.inStock": "现货，准备发货", "modal.qty": "数量: 1", "modal.addToCart": "加入购物车", "modal.buyNow": "立即购买",
+      "cart.title": "购物车", "cart.subtotal": "小计", "cart.checkout": "去结算", "cart.empty": "您的购物车是空的。", "cart.remove": "移除", "cart.added": "已加入",
+      "footer.copyright": "© 2025 YOULIGE 版权所有。",
+      "msg.submitSuccess": "询盘发送成功！我们将尽快与您联系。",
+      "msg.fileSelected": "已选择文件: "
+    },
+    en: {
+      "nav.products": "Products", "nav.projects": "Projects", "nav.process": "Process", "nav.contact": "Contact", "nav.quote": "Get Quote",
+      "hero.subtitle": "Bespoke Manufacturing", "hero.title": "Timeless Design for Modern Spaces", "hero.desc": "Discover our curated collection of premium chairs and office furniture. Crafted with exceptional materials for residential and commercial spaces globally.", "hero.btn": "Explore Collection",
 
-function caseCardHTML(c){
-  return `
-  <article class="case-card" data-cat="${c.cat}" data-title="${c.title}">
-    <div class="case-card__media">
-      <div class="ph"><span class="ph__label">定制实景占位</span></div>
-      <span class="case-card__tag">${c.tag}</span>
-    </div>
-    <div class="case-card__body">
-      <h3 class="case-card__title">${c.title}</h3>
-      <p class="case-card__meta">${c.meta}</p>
-      <div class="case-card__designer"><i>${c.designer.charAt(0)}</i>主案设计师 · ${c.designer}</div>
-      <span class="case-card__cta">看定制细节 →</span>
-    </div>
-  </article>`;
-}
-document.getElementById('caseGrid').innerHTML = CASES.map(caseCardHTML).join('');
-document.getElementById('relatedGrid').innerHTML = CASES.slice(0,3).map(caseCardHTML).join('');
-document.getElementById('sdCases').innerHTML = CASES.slice(0,3).map(caseCardHTML).join('');
-
-document.getElementById('designerList').innerHTML = DESIGNERS.map(d => `
-  <article class="designer-row">
-    <div class="designer-row__avatar">${d.char}</div>
-    <div class="designer-row__main">
-      <h3>${d.name} <span>${d.title} · ${d.years} 年经验 · ${d.style}</span></h3>
-      <p>${d.bio}</p>
-    </div>
-    <a href="#quote" class="designer-row__link" onclick="goHome('#quote');return false;">预约量尺 →</a>
-  </article>
-`).join('');
-
-document.getElementById('caseTabs').addEventListener('click', e => {
-  const btn = e.target.closest('.tab');
-  if (!btn) return;
-  document.querySelectorAll('#caseTabs .tab').forEach(t => t.classList.remove('is-active'));
-  btn.classList.add('is-active');
-  const cat = btn.dataset.cat;
-  document.querySelectorAll('#caseGrid .case-card').forEach(card => {
-    card.style.display = (cat === 'all' || card.dataset.cat === cat) ? '' : 'none';
-  });
-});
-
-function showView(id){
-  document.querySelectorAll('.view').forEach(v => v.classList.remove('is-active'));
-  document.getElementById(id).classList.add('is-active');
-  window.scrollTo({top:0, behavior:'auto'});
-}
-function openCase(title){
-  document.getElementById('detailTitle').textContent = title || '天河区 · 89㎡ 奶油风三居，三口之家的收纳改造';
-  document.getElementById('crumbTitle').textContent = title || '89㎡ 奶油风三居';
-  showView('view-case');
-  document.querySelectorAll('.compare__range').forEach(r => {
-    r.value = 50;
-    r.closest('.compare__item').style.setProperty('--pos','50%');
-  });
-}
-function openService(id){
-  const s = SERVICES[id] || SERVICES.design;
-  document.getElementById('sdTitle').textContent = s.name;
-  document.getElementById('sdSub').textContent = s.sub;
-  document.getElementById('sdPrice').textContent = s.price;
-  document.getElementById('serviceCrumb').textContent = s.crumb;
-  const f = document.querySelector('#view-service .lead-form');
-  if (f) f.dataset.preset = '服务咨询：' + s.name;
-  showView('view-service');
-}
-function goHome(anchor){
-  showView('view-home');
-  if (anchor){
-    setTimeout(() => {
-      const el = document.querySelector(anchor);
-      if (el) el.scrollIntoView({behavior:'smooth', block:'start'});
-    }, 60);
-  }
-}
-
-document.addEventListener('click', e => {
-  const card = e.target.closest('.case-card');
-  if (card){
-    if (e.target.closest('.case-card__cta')){ goHome('#quote'); return; }
-    openCase(card.dataset.title);
-  }
-});
-
-document.querySelectorAll('.service-card').forEach(card => {
-  card.addEventListener('click', () => openService(card.dataset.service));
-});
-
-document.querySelectorAll('.logo').forEach(l => l.addEventListener('click', e => {
-  e.preventDefault(); goHome();
-}));
-
-const nav = document.getElementById('nav');
-window.addEventListener('scroll', () => {
-  nav.classList.toggle('is-scrolled', window.scrollY > 8);
-}, {passive:true});
-document.getElementById('burger').addEventListener('click', () => {
-  document.getElementById('navLinks').classList.toggle('is-open');
-});
-
-document.getElementById('floatBtn').addEventListener('click', () => {
-  document.getElementById('floatPanel').classList.toggle('is-open');
-});
-
-document.querySelectorAll('.compare__range').forEach(range => {
-  range.addEventListener('input', () => {
-    range.closest('.compare__item').style.setProperty('--pos', range.value + '%');
-  });
-});
-
-const sdList = document.querySelector('#view-service .sd-option__list');
-if (sdList){
-  sdList.addEventListener('click', e => {
-    const opt = e.target.closest('.opt');
-    if (!opt) return;
-    opt.classList.toggle('is-active');
-    updateSdSummary();
-  });
-}
-function updateSdSummary(){
-  if (!sdList) return;
-  const vals = [...sdList.querySelectorAll('.opt.is-active')].map(o => o.dataset.value);
-  const el = document.getElementById('sdSummary');
-  if (el) el.textContent = vals.length ? '已选：' + vals.join(' · ') : '尚未选择服务范围';
-}
-updateSdSummary();
-
-const sdThumbs = document.getElementById('sdThumbs');
-if (sdThumbs){
-  sdThumbs.addEventListener('click', e => {
-    const btn = e.target.closest('.sd-thumb');
-    if (!btn) return;
-    sdThumbs.querySelectorAll('.sd-thumb').forEach(b => b.classList.remove('is-active'));
-    btn.classList.add('is-active');
-    document.getElementById('sdMainLabel').textContent = btn.dataset.label + '（占位）';
-  });
-}
-
-function initLeadForm(form){
-  const steps = [...form.querySelectorAll('.lead-form__step')];
-  const progress = [...form.querySelectorAll('.lead-form__progress span')];
-  let current = 0;
-  function showStep(i){
-    steps.forEach((s, idx) => s.classList.toggle('is-active', idx === i));
-    progress.forEach((s, idx) => s.classList.toggle('is-active', idx === i));
-    current = i;
-  }
-  form.addEventListener('click', e => {
-    if (e.target.matches('[data-next]')){
-      const required = [...steps[current].querySelectorAll('[required]')];
-      const empty = required.find(el => !el.value.trim());
-      if (empty){ empty.focus(); empty.style.borderColor = '#C97B5A'; return; }
-      required.forEach(el => el.style.borderColor = '');
-      if (current < steps.length - 1) showStep(current + 1);
+      "projects.title": "Featured Projects", "projects.desc": "From 5-star hotels to private villas, YOULIGE provides high-quality custom furniture solutions for global clients.",
+      "projects.tag1": "HOSPITALITY", "projects.case1": "Bali Luxury Resort",
+      "projects.tag2": "RESIDENTIAL", "projects.case2": "LA Minimalist Villa",
+      "projects.tag3": "COMMERCIAL", "projects.case3": "London City HQ",
+      "process.title": "Our Process", "process.desc": "A transparent, efficient, and professional B2B custom service process, from drawings to delivery.",
+      "process.step1Title": "Consultation", "process.step1Desc": "Submit your floor plan, CAD files, or design concepts for initial evaluation by our team.",
+      "process.step2Title": "Proposal & Quote", "process.step2Desc": "Get detailed drawings and a precise quote including CIF/DDP terms within 48 hours.",
+      "process.step3Title": "Sampling & Production", "process.step3Desc": "We create samples after confirming materials. Mass production and QC begin upon approval.",
+      "process.step4Title": "Global Logistics", "process.step4Desc": "Door-to-door (DDP) or port delivery (CIF) with professional packaging for safe transport.",
+      "filter.all": "All Products", "filter.desk": "Executive Desks", "filter.dining": "Dining", "filter.lounge": "Lounge", "filter.office": "Office",
+      "sort.featured": "Sort by: Featured", "sort.priceAsc": "Price: Low to High", "sort.priceDesc": "Price: High to Low",
+      "contact.tag": "INQUIRY", "contact.title": "Send Your Floor Plan<br>Get a Quote in 48 Hours", "contact.desc": "Attach your floor plan, CAD files, or sketches. Our team will reply with detailed drawings and CIF/DDP pricing.",
+      "form.name": "Name", "form.email": "Email", "form.country": "Country/Port", "form.type": "Project Type", "form.typePlaceholder": "Select", "form.typeHotel": "Hotel Project", "form.typeRestaurant": "Restaurant", "form.typeResidential": "Residential/Villa",
+      "form.attachment": "Attachment (Plan/CAD)", "form.uploadText": "Click or drag files to upload", "form.browse": "Browse Files", "form.message": "Message", "form.messagePlaceholder": "Briefly describe your project — area, style, target date...", "form.submit": "Send Inquiry",
+      "info.title": "Direct Contact", "info.address": "80 meters East of the intersection of Majiao Ave and Chanxi Ave, Shunde District, Foshan, Guangdong, China", "info.hours": "Mon-Sat · 08:00 - 18:00 (GMT+8)", "info.terms": "Trade Terms Supported",
+      "modal.brand": "YOULIGE COLLECTION", "modal.details": "Thoughtful Details", "modal.dimensions": "Dimensions & Design", "modal.dimDesc": "Perfectly proportioned for modern living.", "modal.deskSpec": "Select Model / Size", "modal.deskSpecDesc": "Available in multiple dimensions to meet various office and meeting needs.", "modal.ours": "Our Chair", "modal.others": "Others", "modal.ours1": "Premium solid wood", "modal.ours2": "Ergonomic support", "modal.ours3": "Stain-resistant", "modal.others1": "Particle board", "modal.others2": "Rigid back", "modal.others3": "Fabric pills", "modal.delivery": "Free global shipping. Estimated delivery:", "modal.inStock": "In Stock & Ready to Ship", "modal.qty": "Quantity: 1", "modal.addToCart": "Add to Cart", "modal.buyNow": "Buy It Now",
+      "cart.title": "Shopping Cart", "cart.subtotal": "Subtotal", "cart.checkout": "Checkout", "cart.empty": "Your cart is empty.", "cart.remove": "Remove", "cart.added": "Added",
+      "footer.copyright": "© 2025 YOULIGE. All Rights Reserved.",
+      "msg.submitSuccess": "Inquiry sent successfully! We will contact you soon.",
+      "msg.fileSelected": "Selected file: "
     }
-    if (e.target.matches('[data-prev]') && current > 0) showStep(current - 1);
-  });
-  form.addEventListener('submit', e => {
-    e.preventDefault();
-    const data = Object.fromEntries(new FormData(form).entries());
-    if (form.dataset.preset) data.preset = form.dataset.preset;
-    // TODO: 替换为真实接口 POST /api/leads
-    console.log('lead submitted:', data);
-    form.querySelectorAll('.lead-form__step').forEach(s => s.hidden = true);
-    const p = form.querySelector('.lead-form__progress');
-    if (p) p.hidden = true;
-    form.querySelector('.lead-form__success').hidden = false;
-  });
-}
-document.querySelectorAll('.lead-form').forEach(initLeadForm);
+  };
 
-const modal = document.getElementById('tourModal');
-const panoFallback = document.getElementById('panoFallback');
-let panoViewer = null;
-let panoBooted = false;
+  // 升级后：整合了办公桌（雷霆系列）与原有座椅数据
+  const productsData = [
+    {
+      id: 5, cat: 'desk',
+      title: { zh: '雷霆系列 - 现代实木大班台', en: 'Lei Ting Series - Executive Desk' },
+      images: [
+        // 为了体现PDF中的大气办公桌，此处使用高质场景图，可替换为您自己的图片链接
+        'https://images.unsplash.com/photo-1524758631624-e2822e304c36?q=80&w=1000&auto=format&fit=crop',
+        'https://images.unsplash.com/photo-1518455027359-f3f8164ba6bd?q=80&w=1000&auto=format&fit=crop',
+        'https://images.unsplash.com/photo-1497366216548-37526070297c?q=80&w=1000&auto=format&fit=crop'
+      ],
+      price: 1899.00, origPrice: 2200.00, reviews: 156,
+      colors: [{hex:'#8B7355', idx:0}, {hex:'#2F4F4F', idx:1}],
+      features: {
+        zh: ['做工细致，设计专业，简约凝练', '各个细节都经过精心筛选保证高品质', '优异技术的结晶和精髓', '高端环保饰面，质感高级'],
+        en: ['Careful workmanship, professional design', 'Every detail carefully selected for high quality', 'Crystallization of excellent technology', 'High-end eco-friendly finish']
+      },
+      // 整合PDF底部尺寸表
+      specs: [
+        { model: 'LT-B0116', size: '1600W*1550D*750H', priceOffset: 0 },
+        { model: 'LT-B0122', size: '2200W*1550D*750H', priceOffset: 300 },
+        { model: 'LT-B0124', size: '2400W*1800D*750H', priceOffset: 500 },
+        { model: 'LT-B0128', size: '2880W*2050D*750H', priceOffset: 1000 },
+        { model: 'LT-B0132', size: '3200W*2090D*750H', priceOffset: 1500 }
+      ]
+    },
+    {
+      id: 1, cat: 'dining',
+      title: { zh: '经典软包实木餐椅', en: 'Classic Upholstered Dining Chair' },
+      images: [
+        'https://images.unsplash.com/photo-1592078615290-033ee584e267?q=80&w=1000&auto=format&fit=crop',
+        'https://images.unsplash.com/photo-1551298370-9d3d53740c72?q=80&w=1000&auto=format&fit=crop',
+        'https://images.unsplash.com/photo-1533090481720-856c6e3c1fdc?q=80&w=1000&auto=format&fit=crop'
+      ],
+      price: 189.99, origPrice: 220.00, reviews: 456,
+      colors: [{hex:'#8B7355', idx:0}, {hex:'#A9A9A9', idx:1}, {hex:'#2F4F4F', idx:2}],
+      features: {
+        zh: ['优质实木框架，承重300kg', '高密度海绵坐垫', '高级PU皮混纺面料', '防滑脚垫保护地板'],
+        en: ['Solid wood frame, 300kg capacity', 'High-density foam cushion', 'Premium PU leather blend', 'Anti-slip floor protectors']
+      }
+    },
+    {
+      id: 2, cat: 'dining',
+      title: { zh: '现代极简马鞍皮餐椅', en: 'Minimalist Saddle Leather Chair' },
+      images: [
+        'https://images.unsplash.com/photo-1503602642458-232111445657?q=80&w=1000&auto=format&fit=crop',
+        'https://images.unsplash.com/photo-1567538096630-e0c55bd6374c?q=80&w=1000&auto=format&fit=crop'
+      ],
+      price: 149.00, origPrice: null, reviews: 107,
+      colors: [{hex:'#D2B48C', idx:0}, {hex:'#000000', idx:1}],
+      features: {
+        zh: ['流线型人体工学设计', '马鞍皮坐垫耐用易清洁', '碳素钢椅腿超强承重'],
+        en: ['Ergonomic streamlined design', 'Saddle leather seat, easy to clean', 'Carbon steel legs for strength']
+      }
+    },
+    {
+      id: 3, cat: 'lounge',
+      title: { zh: '豪华包裹式单人休闲椅', en: 'Luxury Wrap-around Armchair' },
+      images: [
+        'https://images.unsplash.com/photo-1567538096630-e0c55bd6374c?q=80&w=1000&auto=format&fit=crop',
+        'https://images.unsplash.com/photo-1598300042247-d088f8ab3a91?q=80&w=1000&auto=format&fit=crop'
+      ],
+      price: 459.00, origPrice: 550.80, reviews: 116,
+      colors: [{hex:'#F5DEB3', idx:0}, {hex:'#8B4513', idx:1}],
+      features: {
+        zh: ['360度包裹式靠背极致舒适', '顶奢头层牛皮', '实木内框结构稳固'],
+        en: ['360-degree wrap-around back', 'Top-grain leather upholstery', 'Solid wood inner frame']
+      }
+    },
+    {
+      id: 4, cat: 'office',
+      title: { zh: '人体工学网布办公椅', en: 'Ergonomic Mesh Office Chair' },
+      images: [
+        'https://images.unsplash.com/photo-1505797149-43b0069ec26b?q=80&w=1000&auto=format&fit=crop',
+        'https://images.unsplash.com/photo-1519947486511-46149fa0a254?q=80&w=1000&auto=format&fit=crop'
+      ],
+      price: 179.99, origPrice: 215.99, reviews: 289,
+      colors: [{hex:'#000000', idx:0}, {hex:'#808080', idx:1}],
+      features: {
+        zh: ['3D可调头枕与腰托', '高弹透气网布', 'SGS认证安全气杆'],
+        en: ['3D adjustable headrest', 'Breathable mesh back', 'SGS certified gas lift']
+      }
+    }
+  ];
 
-const TOUR_CONFIG = {
-  "default": {"firstScene":"living","sceneFadeDuration":800,"autoLoad":true,"showControls":true,"compass":false},
-  "scenes": {
-    "living": {"title":"客厅","type":"equirectangular","panorama":"https://pannellum.org/images/alma.jpg",
-      "hotSpots":[{"pitch":-3,"yaw":118,"type":"scene","text":"去餐厨 →","sceneId":"kitchen"},{"pitch":2,"yaw":-42,"type":"info","text":"整墙收纳 · 低饱和奶油色"}]},
-    "kitchen": {"title":"餐厨","type":"equirectangular","panorama":"https://pannellum.org/images/bma-1.jpg",
-      "hotSpots":[{"pitch":-2,"yaw":90,"type":"scene","text":"去主卧 →","sceneId":"bedroom"},{"pitch":1,"yaw":-120,"type":"scene","text":"回客厅 →","sceneId":"living"},{"pitch":-4,"yaw":20,"type":"info","text":"岛台 + 高柜，动线更顺"}]},
-    "bedroom": {"title":"主卧","type":"equirectangular","panorama":"https://pannellum.org/images/cerro-toco-0.jpg",
-      "hotSpots":[{"pitch":-1,"yaw":160,"type":"scene","text":"去次卧 →","sceneId":"second"},{"pitch":2,"yaw":-60,"type":"scene","text":"回餐厨 →","sceneId":"kitchen"}]},
-    "second": {"title":"次卧","type":"equirectangular","panorama":"https://pannellum.org/images/alma.jpg",
-      "hotSpots":[{"pitch":0,"yaw":30,"type":"scene","text":"去收纳区 →","sceneId":"storage"},{"pitch":0,"yaw":-150,"type":"scene","text":"回主卧 →","sceneId":"bedroom"}]},
-    "storage": {"title":"收纳区","type":"equirectangular","panorama":"https://pannellum.org/images/bma-1.jpg",
-      "hotSpots":[{"pitch":-2,"yaw":70,"type":"scene","text":"去阳台 →","sceneId":"balcony"},{"pitch":0,"yaw":-110,"type":"scene","text":"回次卧 →","sceneId":"second"}]},
-    "balcony": {"title":"阳台","type":"equirectangular","panorama":"https://pannellum.org/images/cerro-toco-0.jpg",
-      "hotSpots":[{"pitch":0,"yaw":180,"type":"scene","text":"回收纳区 →","sceneId":"storage"}]}
-  }
-};
-const ROOMS = [
-  {id:'living',name:'客厅'},{id:'kitchen',name:'餐厨'},{id:'bedroom',name:'主卧'},
-  {id:'second',name:'次卧'},{id:'storage',name:'收纳'},{id:'balcony',name:'阳台'}
-];
-const roomBar = document.getElementById('roomBar');
-roomBar.innerHTML = ROOMS.map((r,i) => `<button class="room-btn${i===0?' is-active':''}" data-scene="${r.id}">${r.name}</button>`).join('');
-roomBar.addEventListener('click', e => {
-  const btn = e.target.closest('.room-btn');
-  if (!btn || !panoViewer) return;
-  roomBar.querySelectorAll('.room-btn').forEach(b => b.classList.remove('is-active'));
-  btn.classList.add('is-active');
-  panoViewer.loadScene(btn.dataset.scene);
-});
-function bootPano(){
-  if (panoBooted) return;
-  panoBooted = true;
-  if (!window.pannellum){ panoFallback.classList.add('is-show'); return; }
-  try {
-    panoViewer = pannellum.viewer('pano', TOUR_CONFIG);
-    panoViewer.on('scenechange', sceneId => {
-      roomBar.querySelectorAll('.room-btn').forEach(b => b.classList.toggle('is-active', b.dataset.scene === sceneId));
+  let currentLang = localStorage.getItem('youlige_lang') || 'zh';
+  let cart = [];
+  let currentProduct = null;
+  let currentFilter = 'all';
+
+  // 语言切换
+  window.setLanguage = function(lang) {
+    currentLang = lang;
+    localStorage.setItem('youlige_lang', lang);
+
+    document.querySelectorAll('[data-i18n]').forEach(el => {
+      const key = el.getAttribute('data-i18n');
+      if (i18n[lang][key]) {
+        if (i18n[lang][key].includes('<br>')) {
+          el.innerHTML = i18n[lang][key];
+        } else {
+          el.textContent = i18n[lang][key];
+        }
+      }
     });
-    panoViewer.on('error', () => panoFallback.classList.add('is-show'));
-    setTimeout(() => { if (!panoViewer.getScene()) panoFallback.classList.add('is-show'); }, 6000);
-    const hint = document.getElementById('panoHint');
-    setTimeout(() => { if (hint) hint.style.opacity = '0'; }, 3600);
-  } catch(err){ console.warn(err); panoFallback.classList.add('is-show'); }
-}
-function openTour(){
-  modal.classList.add('is-open');
-  document.body.style.overflow = 'hidden';
-  requestAnimationFrame(() => setTimeout(bootPano, 60));
-}
-function closeTour(){
-  modal.classList.remove('is-open');
-  document.body.style.overflow = '';
-}
-document.getElementById('startTour').addEventListener('click', openTour);
-document.getElementById('startTour2').addEventListener('click', openTour);
-document.getElementById('closeTour').addEventListener('click', closeTour);
-document.getElementById('playVideo').addEventListener('click', () => alert('视频版暂未上线，可先查看 720° 全景。'));
-document.addEventListener('keydown', e => { if (e.key === 'Escape' && modal.classList.contains('is-open')) closeTour(); });
-modal.addEventListener('click', e => { if (e.target.closest('a[href="#detailQuote"]')) closeTour(); });
+    document.querySelectorAll('[data-i18n-placeholder]').forEach(el => {
+      const key = el.getAttribute('data-i18n-placeholder');
+      if (i18n[lang][key]) el.placeholder = i18n[lang][key];
+    });
+    // 更新所有的语言按钮状态
+    document.querySelectorAll('.lang-btn').forEach(btn => {
+      btn.classList.remove('active');
+      if (btn.textContent.toLowerCase().includes(lang === 'zh' ? '中' : 'en')) {
+        btn.classList.add('active');
+      }
+    });
+    renderProducts();
+    updateCartUI();
+  };
+
+  // Logo 返回顶部
+  window.scrollToTop = function(event) {
+    event.preventDefault();
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  };
+
+  // 移动端菜单
+  window.toggleMobileNav = function() {
+    const nav = document.getElementById('mobileNav');
+    nav.classList.toggle('show');
+    document.body.style.overflow = nav.classList.contains('show') ? 'hidden' : '';
+  };
+
+  // 商品渲染
+  window.renderProducts = function() {
+    const grid = document.getElementById('productGridContainer');
+    let filtered = currentFilter === 'all' ? productsData : productsData.filter(c => c.cat === currentFilter);
+
+    const sortType = document.getElementById('sortSelect').value;
+    if(sortType === 'price-asc') filtered.sort((a,b) => a.price - b.price);
+    if(sortType === 'price-desc') filtered.sort((a,b) => b.price - a.price);
+    
+    grid.innerHTML = filtered.map((c, index) => {
+      const primaryImg = c.images[0];
+      const secondaryImg = c.images.length > 1 ? c.images[1] : primaryImg;
+      const isBest = c.id % 2 === 0;
+      const title = c.title[currentLang];
+      let swatches = '<div class="swatches">';
+      c.colors.forEach(color => {
+        swatches += `<span class="swatch" style="background:${color.hex}" onclick="event.stopPropagation(); openModal(${c.id}, ${color.idx})"></span>`;
+      });
+      swatches += '</div>';
+      
+      return `
+        <div class="p-card fade-up" onclick="openModal(${c.id})" style="transition-delay: ${index * 0.1}s">
+          <div class="p-image-box">
+            ${isBest ? '<span class="badge">Best Seller</span>' : ''}
+            <img src="${primaryImg}" alt="${title}" class="primary" loading="lazy">
+            <img src="${secondaryImg}" alt="${title}" class="secondary" loading="lazy">
+          </div>
+          ${swatches}
+          <div class="rating-row">
+            <div class="stars">★★★★★</div>
+            <span class="rating-num">(${c.reviews})</span>
+          </div>
+          <div class="p-title">${title}</div>
+          <div class="p-price">
+            $${c.price.toFixed(2)}
+            ${c.origPrice ? `<span class="orig-price">$${c.origPrice.toFixed(2)}</span>` : ''}
+          </div>
+          <div class="p-action">
+            <button class="btn-outline" onclick="event.stopPropagation(); addToCart(${c.id})">${i18n[currentLang]['modal.addToCart']}</button>
+          </div>
+        </div>
+      `;
+    }).join('');
+    observeAnimations();
+  };
+
+  document.querySelectorAll('.pill').forEach(btn => {
+    btn.addEventListener('click', () => {
+      document.querySelectorAll('.pill').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      currentFilter = btn.dataset.filter;
+      renderProducts();
+    });
+  });
+
+  window.sortProducts = function() { renderProducts(); };
+
+  window.openModal = function(id, colorIdx = 0) {
+    currentProduct = productsData.find(c => c.id === id);
+    if (!currentProduct) return;
+
+    document.getElementById('mTitle').textContent = currentProduct.title[currentLang];
+    document.getElementById('mPrice').textContent = `$${currentProduct.price.toFixed(2)}`;
+    document.getElementById('buyPrice').textContent = `$${currentProduct.price.toFixed(2)}`;
+
+    if (currentProduct.origPrice) {
+      document.getElementById('mOrigPrice').textContent = `$${currentProduct.origPrice.toFixed(2)}`;
+      document.getElementById('mOrigPrice').style.display = 'inline-block';
+    } else {
+      document.getElementById('mOrigPrice').style.display = 'none';
+    }
+    document.getElementById('mFeatures').innerHTML = currentProduct.features[currentLang].map(f => `<li>${f}</li>`).join('');
+
+    // 办公桌特有逻辑：渲染规格下拉框
+    const specContainer = document.getElementById('specContainer');
+    const specSelect = document.getElementById('mSpecSelect');
+    const specInfo = document.getElementById('mSpecInfo');
+    
+    if (currentProduct.specs) {
+      specContainer.style.display = 'block';
+      specInfo.style.display = 'block';
+      specSelect.innerHTML = currentProduct.specs.map((spec, index) => 
+        `<option value="${index}">${spec.model} - ${spec.size}</option>`
+      ).join('');
+      
+      // 默认选中第一项尺寸
+      specInfo.textContent = currentProduct.specs[0].size;
+      document.getElementById('mPrice').textContent = `$${(currentProduct.price + currentProduct.specs[0].priceOffset).toFixed(2)}`;
+      document.getElementById('buyPrice').textContent = `$${(currentProduct.price + currentProduct.specs[0].priceOffset).toFixed(2)}`;
+    } else {
+      specContainer.style.display = 'none';
+      specInfo.style.display = 'none';
+    }
+
+    document.getElementById('mMainImg').src = currentProduct.images[colorIdx] || currentProduct.images[0];
+    let thumbHtml = '';
+    currentProduct.images.forEach((img, idx) => {
+      thumbHtml += `<img src="${img}" onclick="changeModalImg('${img}', this)" class="${idx === colorIdx ? 'active' : ''}" alt="Thumb">`;
+    });
+    document.getElementById('mThumbnails').innerHTML = thumbHtml;
+    document.getElementById('productModal').classList.add('show');
+    document.body.style.overflow = 'hidden';
+  };
+
+  window.updateModalPrice = function() {
+    if (!currentProduct || !currentProduct.specs) return;
+    const selectedIndex = parseInt(document.getElementById('mSpecSelect').value);
+    const spec = currentProduct.specs[selectedIndex];
+    const finalPrice = currentProduct.price + (spec.priceOffset || 0);
+    
+    document.getElementById('mPrice').textContent = `$${finalPrice.toFixed(2)}`;
+    document.getElementById('buyPrice').textContent = `$${finalPrice.toFixed(2)}`;
+    
+    // 更新尺寸图示中的文字
+    document.getElementById('mSpecInfo').textContent = spec.size;
+  };
+
+  window.changeModalImg = function(src, el) {
+    const mainImg = document.getElementById('mMainImg');
+    mainImg.style.opacity = 0;
+    setTimeout(() => {
+      mainImg.src = src;
+      mainImg.style.opacity = 1;
+    }, 150);
+    document.querySelectorAll('#mThumbnails img').forEach(i => i.classList.remove('active'));
+    if(el) el.classList.add('active');
+  };
+
+  window.closeModal = function() {
+    document.getElementById('productModal').classList.remove('show');
+    document.body.style.overflow = '';
+  };
+
+  // 购物车逻辑
+  window.toggleCart = function() {
+    document.getElementById('cartDrawer').classList.toggle('show');
+    document.getElementById('cartOverlay').classList.toggle('show');
+  };
+
+  window.addToCart = function(id) {
+    const product = productsData.find(c => c.id === id);
+    if (!product) return;
+    
+    // 深拷贝，防止污染原数据
+    let finalProduct = JSON.parse(JSON.stringify(product)); 
+
+    // 如果是有规格的产品（如办公桌），默认选第一个尺寸
+    if (finalProduct.specs && finalProduct.specs.length > 0) {
+      const spec = finalProduct.specs[0];
+      finalProduct.price = finalProduct.price + (spec.priceOffset || 0);
+      finalProduct.id = `${finalProduct.id}_${spec.model}`;
+      finalProduct.title.zh = `${finalProduct.title.zh} (${spec.model})`;
+      finalProduct.title.en = `${finalProduct.title.en} (${spec.model})`;
+    }
+
+    const existing = cart.find(item => item.id === finalProduct.id);
+    if (existing) {
+      existing.qty += 1;
+    } else {
+      cart.push({ ...finalProduct, qty: 1 });
+    }
+    updateCartUI();
+
+    const countEl = document.getElementById('cartCount');
+    countEl.style.transform = 'scale(1.4)';
+    setTimeout(() => countEl.style.transform = 'scale(1)', 200);
+    showToast(i18n[currentLang]['cart.added']);
+  };
+
+  window.addToCartFromModal = function() {
+    const qty = parseInt(document.getElementById('buyQty').value);
+    if (!currentProduct) return;
+
+    // 深拷贝
+    let finalProduct = JSON.parse(JSON.stringify(currentProduct));
+
+    // 如果有规格选择，处理规格
+    if (currentProduct.specs) {
+      const selectedIndex = parseInt(document.getElementById('mSpecSelect').value);
+      const spec = currentProduct.specs[selectedIndex];
+      finalProduct.price = currentProduct.price + (spec.priceOffset || 0);
+      finalProduct.id = `${currentProduct.id}_${spec.model}`; 
+      finalProduct.title.zh = `${currentProduct.title.zh} (${spec.model})`;
+      finalProduct.title.en = `${currentProduct.title.en} (${spec.model})`;
+    }
+
+    const existing = cart.find(item => item.id === finalProduct.id);
+    if (existing) {
+      existing.qty += qty;
+    } else {
+      cart.push({ ...finalProduct, qty });
+    }
+    updateCartUI();
+    closeModal();
+    toggleCart();
+  };
+
+  function updateCartUI() {
+    const count = cart.reduce((sum, item) => sum + item.qty, 0);
+    document.getElementById('cartCount').textContent = count;
+
+    const container = document.getElementById('cartItems');
+    if(cart.length === 0) {
+      container.innerHTML = `<p style="text-align:center; color:#999; padding: 20px 0;">${i18n[currentLang]['cart.empty']}</p>`;
+      document.getElementById('cartTotal').textContent = '$0.00';
+      return;
+    }
+    let total = 0;
+    container.innerHTML = cart.map(item => {
+      total += item.price * item.qty;
+      return `
+        <div style="display:flex; gap:16px; margin-bottom:20px; border-bottom:1px solid #eee; padding-bottom:20px;">
+          <img src="${item.images[0]}" style="width:70px; height:90px; object-fit:cover; background:#F5F5F5;">
+          <div style="flex:1;">
+            <div style="font-size:14px; font-weight:500; margin-bottom:4px;">${item.title[currentLang]}</div>
+            <div style="font-size:13px; color:#666; margin-bottom:8px;">$${item.price.toFixed(2)} x ${item.qty}</div>
+            <button onclick="removeFromCart('${item.id}')" style="font-size:11px; color:#999; text-decoration:underline;">${i18n[currentLang]['cart.remove']}</button>
+          </div>
+        </div>
+      `;
+    }).join('');
+    document.getElementById('cartTotal').textContent = `$${total.toFixed(2)}`;
+  }
+
+  window.removeFromCart = function(id) {
+    cart = cart.filter(item => item.id !== id);
+    updateCartUI();
+  };
+
+  // 真实文件上传逻辑
+  window.handleFileSelect = function(event) {
+    const file = event.target.files[0];
+    if (file) {
+      const uploadBox = document.getElementById('uploadBox');
+      const uploadText = document.getElementById('uploadText');
+      uploadBox.classList.add('file-selected');
+      uploadText.innerHTML = `${i18n[currentLang]['msg.fileSelected']} <b>${file.name}</b>`;
+    }
+  };
+
+  // 表单提交逻辑
+  window.submitForm = function(event) {
+    event.preventDefault();
+    showToast(i18n[currentLang]['msg.submitSuccess']);
+    event.target.reset();
+
+    // 重置上传框状态
+    const uploadBox = document.getElementById('uploadBox');
+    const uploadText = document.getElementById('uploadText');
+    uploadBox.classList.remove('file-selected');
+    uploadText.innerHTML = `<span data-i18n="form.uploadText">${i18n[currentLang]['form.uploadText']}</span> <span data-i18n="form.browse">${i18n[currentLang]['form.browse']}</span>`;
+  };
+
+  // 全局提示 Toast
+  window.showToast = function(msg) {
+    const toast = document.getElementById('toast');
+    document.getElementById('toastMsg').textContent = msg;
+    toast.classList.add('show');
+    setTimeout(() => {
+      toast.classList.remove('show');
+    }, 3000);
+  };
+
+  // 滚动动画
+  function observeAnimations() {
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) entry.target.classList.add('visible');
+      });
+    }, { threshold: 0.1 });
+    document.querySelectorAll('.fade-up').forEach(el => observer.observe(el));
+  }
+
+  // 监听滚动，控制返回顶部按钮
+  window.addEventListener('scroll', () => {
+    const btn = document.getElementById('backToTop');
+    if (window.scrollY > 300) {
+      btn.classList.add('show');
+    } else {
+      btn.classList.remove('show');
+    }
+  });
+
+  // 初始化
+  setLanguage(currentLang);
+});
 </script>
 </body>
 </html>
+
+
+
+
+
